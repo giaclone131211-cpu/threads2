@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1015">
+  <meta name="description" content="Công cụ nghiên cứu bài viết Threads công khai, không cần đăng nhập.">
+  <title>Threads Research Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script defer src="/static/js/app.js?v=20261125-multi-image-carousel-preview"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Thanh điều hướng">
+      <a class="brand" href="/" aria-label="Threads Research Desk - Trang chủ">
+        <span class="brand-mark" aria-hidden="true">@</span>
+        <span class="brand-name">threads<span>desk</span></span>
+      </a>
+
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="side-nav">
+        <a class="side-link active" href="#workspace" aria-current="page">
+          <span class="nav-icon" aria-hidden="true">⌕</span><span>Nghiên cứu bài viết</span>
+        </a>
+        <a class="side-link" href="#workflow" data-scroll="workflow">
+          <span class="nav-icon" aria-hidden="true">◇</span><span>Quy trình</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="privacy-card">
+          <span class="privacy-icon" aria-hidden="true">✓</span>
+          <div><strong>Chế độ công khai</strong><p>Không yêu cầu đăng nhập Threads</p></div>
+        </div>
+        <div class="build-label"><span class="status-dot"></span> MILESTONE M2 + TTS <span class="build-version">v0.3</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workspace</span><span class="breadcrumb-sep">/</span><strong>Research Desk</strong></div>
+        <div class="topbar-right">
+          <span class="connection-pill" id="backend-status"><span class="status-dot"></span> Đang kiểm tra backend…</span>
+          <button class="secondary-button settings-open-button" id="app-settings-open" type="button" aria-haspopup="dialog" aria-controls="app-settings-dialog">⚙ Cài đặt</button>
+          <span class="avatar" aria-label="Người dùng">T</span>
+        </div>
+      </header>
+
+      <section class="intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THREADS CONTENT WORKSPACE</div>
+        <h1>Tìm đúng bài viết.<br><span>Chọn đúng câu chuyện.</span></h1>
+        <p class="intro-copy">Tìm bài theo chủ đề hoặc đưa danh sách link Threads vào để chọn bài phù hợp nhất. Hoạt động với nội dung công khai, không đăng nhập.</p>
+      </section>
+
+      <section class="workspace-card" aria-labelledby="tool-heading">
+        <div class="card-heading">
+          <div>
+            <div class="section-kicker">CÔNG CỤ</div>
+            <h2 id="tool-heading">Bắt đầu nghiên cứu</h2>
+          </div>
+          <span class="m1-badge">M2 + M3 · AUTO GPU/CPU TTS</span>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Chọn cách tìm bài">
+          <button class="tab-button" id="tab-pick" type="button" role="tab" aria-selected="true" aria-controls="panel-pick" data-tab="pick">
+            <span class="tab-symbol" aria-hidden="true">↗</span> Chọn bài từ danh sách link
+          </button>
+          <button class="tab-button" id="tab-search" type="button" role="tab" aria-selected="false" aria-controls="panel-search" data-tab="search" tabindex="-1">
+            <span class="tab-symbol" aria-hidden="true">⌕</span> Tìm kiếm chủ đề
+          </button>
+        </div>
+
+        <div class="tab-panel" id="panel-search" role="tabpanel" aria-labelledby="tab-search" hidden>
+          <form id="search-form" class="research-form">
+            <div class="form-intro">
+              <div class="form-icon search-icon" aria-hidden="true">⌕</div>
+              <div><h3>Tìm bài theo chủ đề</h3><p>Nhập từ khóa hoặc một cụm chủ đề bạn muốn khám phá.</p></div>
+            </div>
+            <label class="field-label" for="topic">CHỦ ĐỀ / TỪ KHÓA</label>
+            <div class="input-wrap">
+              <span class="input-leading" aria-hidden="true">#</span>
+              <input id="topic" name="topic" type="text" placeholder="Ví dụ: tâm sự công sở, chuyện nghề, khởi nghiệp…" autocomplete="off" required>
+            </div>
+            <div class="form-options">
+              <label class="check-option"><input type="checkbox" id="best-first" checked><span class="custom-check" aria-hidden="true"></span><span>Ưu tiên bài phù hợp nhất</span></label>
+              <div class="count-control"><label for="search-comments">Số bình luận lấy</label><select id="search-comments" name="max_comments"><option>3</option><option>6</option><option selected>9</option><option>12</option><option>15</option><option>18</option><option>21</option><option>24</option><option>27</option><option>30</option><option>33</option><option>36</option><option>39</option><option>42</option><option>45</option><option>48</option></select></div>
+            </div>
+            <button class="primary-button" type="submit"><span>Chạy tìm kiếm chủ đề</span><span aria-hidden="true">→</span></button>
+            <p class="form-footnote"><span aria-hidden="true">i</span> Backend sẽ thử tìm trên tuyến công khai. M0 từng gặp LOGIN_WALL khi chưa đăng nhập; nếu Threads tiếp tục chặn, ứng dụng sẽ báo đúng lỗi và không tự tạo kết quả.</p>
+          </form>
+        </div>
+
+        <div class="tab-panel" id="panel-pick" role="tabpanel" aria-labelledby="tab-pick">
+          <form id="pick-form" class="research-form">
+            <div class="form-intro">
+              <div class="form-icon pick-icon" aria-hidden="true">↗</div>
+              <div><h3>Chọn bài từ danh sách link</h3><p>Dán các link Threads công khai. Mỗi dòng là một bài viết cần đánh giá.</p></div>
+            </div>
+            <label class="field-label" for="post-links">DANH SÁCH LINK THREADS</label>
+            <textarea id="post-links" name="links" rows="5" placeholder="https://www.threads.net/@tai_khoan/post/…&#10;https://www.threads.net/@tai_khoan/post/…&#10;https://www.threads.net/@tai_khoan/post/…" spellcheck="false" required></textarea>
+            <div class="form-options">
+              <span class="link-hint"><span aria-hidden="true">↳</span> Một link trên mỗi dòng</span>
+              <div class="count-control"><label for="pick-comments">Số bình luận lấy</label><select id="pick-comments" name="max_comments"><option>3</option><option>6</option><option selected>9</option><option>12</option><option>15</option><option>18</option><option>21</option><option>24</option><option>27</option><option>30</option><option>33</option><option>36</option><option>39</option><option>42</option><option>45</option><option>48</option></select></div>
+              <label class="count-control"><span>Sắp xếp bình luận</span><select id="pick-comment-sort"><option value="likes" selected>Nhiều tim nhất</option><option value="newest">Mới nhất</option></select></label>
+              <label class="count-control"><span>Lọc tối thiểu lượt tim</span><input id="pick-min-likes" type="number" min="0" max="1000000000" value="0" step="1"></label>
+            </div>
+            <button class="primary-button" type="submit"><span>Cào và xếp hạng</span><span aria-hidden="true">→</span></button>
+            <p class="form-footnote"><span aria-hidden="true">i</span> Backend M0 đang hoạt động · tối đa 20 link/lượt · chỉ đọc nội dung công khai, không đăng nhập.</p>
+          </form>
+        </div>
+
+        <div class="inline-status" id="inline-status" role="status" aria-live="polite" hidden></div>
+        <section class="job-progress" id="job-progress" aria-live="polite" hidden>
+          <div class="progress-topline"><strong id="progress-title">Đang xử lý…</strong><span id="progress-count">0/0</span></div>
+          <div class="progress-track"><span id="progress-bar"></span></div>
+          <p id="progress-detail">Đang kết nối backend.</p>
+        </section>
+        <section class="results-section" id="results" aria-labelledby="results-heading" hidden>
+          <div class="results-header">
+            <div><div class="section-kicker">KẾT QUẢ THU THẬP</div><h2 id="results-heading">Bài viết được xếp hạng</h2></div>
+            <span class="result-count" id="result-count"></span>
+          </div>
+          <p class="result-summary" id="result-summary"></p>
+          <div class="result-actions">
+            <button class="secondary-button" type="button" id="listen-result" hidden>♫ Tạo giọng đọc bài dẫn đầu</button>
+            <button class="secondary-button" type="button" id="video-result">▶ Xuất video thẻ bài (không giọng đọc)</button>
+            <button class="secondary-button" type="button" data-export="json">Tải JSON</button>
+            <button class="secondary-button" type="button" data-export="csv">Tải CSV</button>
+            <button class="secondary-button" type="button" data-export="txt">Tải TXT</button>
+          </div>
+          <section class="card-studio" id="card-studio" aria-labelledby="card-studio-heading" hidden>
+            <div class="card-studio-head">
+              <div>
+                <div class="section-kicker">THẺ BÀI TRONG VIDEO</div>
+                <h3 id="card-studio-heading">Xem lại từng thẻ trước khi xuất</h3>
+              </div>
+              <button class="secondary-button" type="button" id="cards-build">Dựng thẻ bài</button>
+            </div>
+            <label class="card-blur-default"><input type="checkbox" id="cards-blur-default" checked> Làm mờ tên và avatar (mặc định)</label>
+            <label class="card-blur-default"><input type="checkbox" id="cards-read-image-text" checked> Tự nhận diện và đọc chữ xuất hiện trong ảnh (OCR tiếng Việt)</label>
+            <p class="tts-help" id="cards-status" role="status" aria-live="polite" hidden></p>
+            <section class="job-progress card-progress" id="cards-progress" aria-live="polite" hidden>
+              <div class="progress-topline"><strong id="cards-progress-title">Đang dựng thẻ…</strong><span id="cards-progress-count">0%</span></div>
+              <div class="progress-track"><span id="cards-progress-bar"></span></div>
+              <p id="cards-progress-detail">Đang chuẩn bị ảnh và nội dung.</p>
+            </section>
+            <div class="cards-grid" id="cards-grid"></div>
+            <section class="segment-studio" id="segment-studio" hidden aria-labelledby="segment-studio-heading">
+              <div class="segment-studio-head">
+                <div>
+                  <div class="section-kicker">ONE IMAGE · ONE TTS TASK</div>
+                  <h3 id="segment-studio-heading">Lời đọc riêng cho từng ảnh</h3>
+                  <p class="tts-help">Mỗi ảnh có một kịch bản, một tác vụ VieNeu và một file WAV riêng. Khi xuất video, ảnh chỉ hiển thị trong đúng thời lượng giọng đọc của chính ảnh đó.</p>
+                </div>
+                <span class="segment-count" id="segment-count">0 phân đoạn</span>
+              </div>
+              <div class="segment-list" id="segment-list"></div>
+              <div class="segment-batch-progress" id="segments-batch-progress" hidden>
+                <div class="task-progress-line"><span id="segments-batch-message">Đang chuẩn bị tạo WAV…</span><strong id="segments-batch-count">0%</strong></div>
+                <span class="task-progress-track"><span id="segments-batch-bar"></span></span>
+              </div>
+
+              <section class="video-editor-panel" aria-labelledby="video-editor-heading">
+                <div class="video-editor-heading">
+                  <div>
+                    <div class="section-kicker">VIDEO STUDIO</div>
+                    <h4 id="video-editor-heading">Thiết lập video và phân cảnh</h4>
+                    <p class="tts-help">Ảnh và WAV đã tạo ở trên sẽ tự ghép theo đúng thứ tự. Có thể chọn video nền, tinh chỉnh bố cục và xem thử trước khi tải.</p>
+                  </div>
+                  <span class="video-editor-ready" id="video-editor-ready">Đang chờ WAV</span>
+                </div>
+                <div class="video-editor-options">
+                  <div class="video-editor-field">
+                    <label class="field-label" for="karaoke-title">TIÊU ĐỀ HIỂN THỊ (TÙY CHỌN)</label>
+                    <input id="karaoke-title" type="text" maxlength="100" placeholder="Ví dụ: Câu chuyện hôm nay">
+                  </div>
+                  <div class="video-editor-field">
+                    <label class="field-label" for="karaoke-bg">VIDEO NỀN (MP4 / WEBM / MOV)</label>
+                    <input id="karaoke-bg" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov">
+                    <span class="tts-help" id="karaoke-bg-name">Chưa chọn video — sẽ dùng nền chuyển động mặc định.</span>
+                  </div>
+                </div>
+                <details class="video-advanced-settings" id="video-advanced-settings">
+                  <summary>⚙ Chỉnh sửa chữ, bố cục và chất lượng video</summary>
+                  <div class="video-settings-grid">
+                    <label class="video-setting video-setting-text">
+                      <span>Chữ thương hiệu trên video</span>
+                      <input id="video-brand-text" type="text" maxlength="40" value="THREADS DESK" placeholder="Ví dụ: Threads Desk">
+                    </label>
+                    <label class="video-setting video-setting-text">
+                      <span>Mẫu chữ phân cảnh</span>
+                      <input id="video-scene-label-template" type="text" maxlength="80" value="{type} {current}/{total}" placeholder="{type} {current}/{total}">
+                    </label>
+                    <label class="video-setting video-setting-select">
+                      <span>Tốc độ khung hình</span>
+                      <select id="video-frame-rate"><option value="30" selected>30 FPS · mượt, nhẹ</option><option value="60">60 FPS · cần máy khỏe hơn</option></select>
+                    </label>
+                    <label class="video-setting video-setting-select">
+                      <span>Chất lượng mã hóa</span>
+                      <select id="video-quality"><option value="balanced" selected>Cân bằng · ổn định, ít giật</option><option value="high">Cao · ưu tiên hình ảnh</option></select>
+                    </label>
+                    <label class="video-setting">
+                      <span>Kích thước thẻ <strong id="video-card-scale-value">100%</strong></span>
+                      <input id="video-card-scale" type="range" min="50" max="120" step="1" value="100">
+                    </label>
+                    <label class="video-setting">
+                      <span>Vị trí ngang <strong id="video-card-x-value">0 px</strong></span>
+                      <input id="video-card-x" type="range" min="-240" max="240" step="4" value="0">
+                    </label>
+                    <label class="video-setting">
+                      <span>Vị trí dọc <strong id="video-card-y-value">0 px</strong></span>
+                      <input id="video-card-y" type="range" min="-300" max="300" step="5" value="0">
+                    </label>
+                    <label class="video-setting">
+                      <span>Bo góc thẻ <strong id="video-card-radius-value">16 px</strong></span>
+                      <input id="video-card-radius" type="range" min="0" max="64" step="1" value="16">
+                    </label>
+                    <label class="video-setting">
+                      <span>Thời gian mỗi ảnh <strong id="video-image-duration-value">4 giây</strong></span>
+                      <input id="video-image-duration" type="range" min="1" max="20" step="0.5" value="4">
+                    </label>
+                    <input id="video-caption-size" type="range" min="28" max="76" value="54" hidden aria-hidden="true">
+                    <input id="video-caption-y" type="range" min="80" max="460" value="220" hidden aria-hidden="true">
+                    <input id="video-caption-opacity" type="range" min="0" max="100" value="78" hidden aria-hidden="true">
+                    <label class="video-setting video-setting-check">
+                      <span>Hiển thị nhãn phân cảnh</span>
+                      <input id="video-show-scene-label" type="checkbox" checked>
+                    </label>
+                  </div>
+                  <p class="tts-help">Các chỉnh sửa được áp dụng ngay trên màn hình dựng. Khi đã hài lòng, kết xuất và tải MP4 H.264/AAC để đăng TikTok.</p>
+                </details>
+                <section class="live-editor" id="live-editor" aria-labelledby="live-editor-heading">
+                  <div class="live-editor-heading">
+                    <div>
+                      <div class="section-kicker">LIVE VIDEO MONITOR</div>
+                      <h4 id="live-editor-heading">Màn hình dựng và timeline thời gian thực</h4>
+                      <p class="tts-help">Nạp ảnh/WAV một lần. Kéo thanh thời gian, chọn clip hoặc chỉnh thông số để xem khung hình cập nhật ngay — không cần kết xuất lại video.</p>
+                    </div>
+                    <span class="live-editor-state" id="editor-preview-state">CHƯA NẠP TIMELINE</span>
+                  </div>
+                  <div class="live-editor-workspace">
+                    <div class="live-editor-monitor-wrap">
+                      <div class="live-editor-monitor-top"><span>PROGRAM · 9:16</span><span id="editor-active-scene">CHƯA CHỌN CẢNH</span></div>
+                      <canvas id="editor-preview-canvas" width="540" height="960" tabindex="0" aria-label="Màn hình xem trước video trực tiếp. Kéo để điều chỉnh vị trí thẻ bài."></canvas>
+                      <div id="editor-media-thumbnails" class="editor-media-thumbnails" hidden aria-label="Tất cả ảnh đính kèm trong phân cảnh"></div>
+                      <p class="editor-monitor-hint">Ảnh trong cùng bình luận sẽ tự chuyển lần lượt khi phát xem trước; chọn ảnh nhỏ bên dưới để xem thủ công.</p>
+                      <p class="editor-monitor-hint editor-monitor-hint-secondary">Kéo trực tiếp thẻ trên màn hình để đổi vị trí · Cuộn trên màn hình để đổi kích thước</p>
+                    </div>
+                    <div class="live-editor-timeline-panel">
+                      <div class="editor-transport">
+                        <button class="secondary-button" id="editor-load-preview" type="button" disabled>⇩ Nạp ảnh và WAV</button>
+                        <button class="primary-button" id="editor-play" type="button" disabled>▶ Phát xem trước</button>
+                        <button class="secondary-button" id="editor-stop" type="button" disabled>■ Dừng</button>
+                        <strong class="editor-timecode" id="editor-timecode">00:00.0 / 00:00.0</strong>
+                      </div>
+                      <div class="editor-timeline-tools">
+                        <label for="editor-timeline-zoom">ZOOM TIMELINE <strong id="editor-timeline-zoom-value">100%</strong></label>
+                        <input id="editor-timeline-zoom" type="range" min="50" max="200" step="10" value="100">
+                        <button class="text-button" id="editor-timeline-fit" type="button">Vừa khung</button>
+                      </div>
+                      <label class="editor-scrub-label" for="editor-timeline-scrub">VỊ TRÍ PHÁT</label>
+                      <input id="editor-timeline-scrub" class="editor-scrub" type="range" min="0" max="1000" step="1" value="0" disabled>
+                      <div class="editor-timeline-ruler"><span>00:00</span><span id="editor-duration-label">--:--</span></div>
+                      <div class="editor-track-label">VIDEO · ẢNH / THẺ BÀI</div>
+                      <div class="editor-track-viewport"><div class="editor-timeline-track" id="editor-video-track"><span class="editor-track-empty">Nạp dữ liệu để tạo timeline</span></div></div>
+                      <div id="editor-image-timing" class="editor-image-timing" aria-live="polite" hidden></div>
+                      <div class="editor-track-label">AUDIO · GIỌNG ĐỌC</div>
+                      <div class="editor-track-viewport"><div class="editor-timeline-track editor-audio-track" id="editor-audio-track"><span class="editor-track-empty">WAV sẽ hiển thị theo từng phân cảnh</span></div></div>
+                      <p class="tts-help" id="editor-preview-hint">Kéo clip ở track Video để đổi thứ tự cảnh; ảnh và WAV sẽ luôn đi cùng nhau. Chỉ tải video sau khi kiểm tra bản cuối.</p>
+                    </div>
+                  </div>
+                </section>
+                <div class="segment-toolbar video-preview-toolbar">
+                  <button class="secondary-button" type="button" id="segments-generate-all">♫ Tạo giọng cho tất cả ảnh</button>
+                  <button class="primary-button" type="button" id="segments-export" disabled>⬇ Kết xuất MP4</button>
+                  <button class="primary-button" type="button" id="segments-download" disabled>↓ Tải video MP4</button>
+                </div>
+                <div class="segment-batch-progress" id="segments-export-progress" hidden>
+                  <div class="task-progress-line"><span id="segments-export-progress-message">Đang chuẩn bị video…</span><strong id="segments-export-progress-count">0%</strong></div>
+                  <span class="task-progress-track"><span id="segments-export-progress-bar"></span></span>
+                </div>
+                <video id="segments-preview-video" class="segments-preview-video" controls playsinline preload="metadata" hidden></video>
+                <p class="tts-help segments-preview-status" id="segments-preview-status" role="status" aria-live="polite">Dùng màn hình dựng trực tiếp để kiểm tra và chỉnh khung hình. Khi hài lòng, bấm Kết xuất MP4.</p>
+                <p class="tts-help segment-global-status" id="segments-global-status" role="status" aria-live="polite">Hãy kiểm tra lời thoại từng ảnh, sau đó tạo giọng riêng cho từng phân đoạn.</p>
+              </section>
+            </section>
+          </section>
+          <div id="result-ranking" class="result-ranking"></div>
+          <div id="result-failures" class="result-failures" hidden></div>
+          <p class="result-disclaimer" id="result-disclaimer"></p>
+        </section>
+      </section>
+
+      <section class="voice-studio" id="voice-studio" aria-labelledby="voice-studio-heading">
+        <div class="section-heading-row">
+          <div>
+            <div class="section-kicker">VOICE STUDIO · VIENEU CLOUD V4 / LOCAL</div>
+            <h2 id="voice-studio-heading">Chọn giọng đọc và nạp engine</h2>
+          </div>
+          <span class="tts-engine-pill" id="tts-engine-pill" data-state="not_started">CHƯA NẠP MODEL</span>
+        </div>
+        <div class="voice-studio-card">
+          <div class="tts-engine-row">
+            <div>
+              <strong id="tts-engine-title">VieNeu Cloud V4 · giọng tiếng Việt</strong>
+              <p id="tts-engine-detail">Cloud V4 không cần tải model về máy. Có thể chuyển sang engine cục bộ nếu muốn sử dụng GPU/CPU sẵn có.</p>
+            </div>
+            <button class="secondary-button" id="tts-init" type="button">Tải danh sách giọng V4</button>
+          </div>
+          <div class="tts-provider-row" hidden>
+            <label class="tts-provider-field" for="tts-provider">
+              <span class="field-label">ENGINE GIỌNG ĐỌC</span>
+              <select id="tts-provider">
+                <option value="cloud" selected>VieNeu Cloud V4 · Adam Tốp Tốp</option>
+                <option value="local">VieNeu-TTS v3 · GPU / CPU máy này</option>
+              </select>
+            </label>
+          </div>
+          <div class="tts-editor-grid tts-editor-grid-compact">
+            <div class="tts-voice-control">
+              <label class="field-label" for="tts-voice">GIỌNG ĐỌC</label>
+              <input id="tts-voice-search" type="search" placeholder="Tìm giọng theo tên, vùng miền…" autocomplete="off">
+              <select id="tts-voice" disabled>
+                <option value="Adam Tốp Tốp">Adam Tốp Tốp · Nam · Miền Nam</option>
+              </select>
+              <p class="tts-help">Danh sách gồm giọng VieNeu và hồ sơ clone Local đã lưu. Chọn giọng clone sẽ tự chuyển sang engine cục bộ.</p>
+            </div>
+            <div class="tts-text-control" hidden>
+              <label class="field-label" for="tts-text">BIÊN TẬP KỊCH BẢN · TỐI ĐA 3.000 KÝ TỰ</label>
+              <textarea id="tts-text" rows="5" maxlength="3000" placeholder="Chỉnh sửa câu chữ, xuống dòng theo đoạn và thêm dấu câu để điều khiển nhịp đọc…"></textarea>
+              <div class="tts-text-footer"><span id="tts-char-count">0/3.000 ký tự</span><button class="text-button" id="tts-fill-best" type="button">Lấy bài dẫn đầu + 3 bình luận</button></div>
+            </div>
+          </div>
+          <details class="abbrev-settings" id="abbrev-settings">
+            <summary>
+              <span><strong>⚙ Chuẩn hóa chữ viết tắt</strong><small id="abbrev-summary-count">Đang tải từ điển…</small></span>
+              <span class="abbrev-summary-action">TỰ ÁP DỤNG KHI TẠO WAV</span>
+            </summary>
+            <div class="abbrev-settings-body">
+              <p class="tts-help">Tìm, bật/tắt hoặc sửa cách đọc. Nhiều biến thể cách nhau bằng dấu <code>|</code>. Nội dung gốc trên thẻ không đổi; chỉ bản gửi cho TTS được chuẩn hóa.</p>
+              <div class="abbrev-list-toolbar">
+                <input id="abbrev-search" type="search" placeholder="Tìm viết tắt hoặc cách đọc…" autocomplete="off">
+                <span id="abbrev-visible-count">0 quy tắc</span>
+                <button class="secondary-button abbrev-bulk-button" id="abbrev-enable-all" type="button" title="Bật tất cả quy tắc, kể cả các mục đang bị ẩn bởi bộ lọc">Chọn tất cả · Bật</button>
+                <button class="secondary-button abbrev-bulk-button" id="abbrev-disable-all" type="button" title="Tắt tất cả quy tắc">Bỏ chọn tất cả</button>
+              </div>
+              <div class="abbrev-column-head"><span>BẬT</span><span>MẪU VIẾT TẮT / CÁCH VIẾT</span><span>ĐỌC THÀNH</span><span></span></div>
+              <div class="abbrev-rules" id="abbrev-rules" aria-label="Danh sách quy tắc viết tắt"></div>
+              <div class="abbrev-actions">
+                <button class="secondary-button" id="abbrev-add" type="button">＋ Thêm quy tắc</button>
+                <button class="secondary-button" id="abbrev-reset" type="button">Khôi phục mặc định</button>
+                <button class="secondary-button" id="abbrev-import-button" type="button">Nạp file cấu hình</button><input id="abbrev-import-file" type="file" accept="application/json,.json" hidden><button class="secondary-button" id="abbrev-export" type="button">Tải file cấu hình</button>
+                <button class="primary-button" id="abbrev-save" type="button">Lưu cấu hình</button>
+              </div>
+              <label class="field-label abbrev-sample-label" for="abbrev-sample-text">VĂN BẢN MẪU ĐỂ KIỂM TRA CÁCH ĐỌC</label>
+              <textarea id="abbrev-sample-text" class="abbrev-sample-text" rows="3" maxlength="3000">Mình ko biết mn đã đọc tin nhắn chưa, bạn cứ ib hoặc rep nhé.</textarea>
+              <div class="abbrev-preview-actions">
+                <button class="text-button" id="abbrev-preview" type="button">Xem trước chuẩn hóa</button>
+                <span class="tts-help" id="abbrev-status" role="status" aria-live="polite">Đang tải từ điển viết tắt…</span>
+              </div>
+              <div class="abbrev-preview-result" id="abbrev-preview-result" hidden>
+                <span class="field-label">VĂN BẢN SAU CHUẨN HÓA</span>
+                <p id="abbrev-preview-text"></p>
+                <small id="abbrev-preview-warning" hidden></small>
+              </div>
+            </div>
+          </details>
+          <div class="tts-spoken" id="tts-spoken" hidden>
+            <span class="field-label">CHỮ THỰC SỰ ĐƯỢC ĐỌC</span>
+            <p id="tts-spoken-text"></p>
+            <p class="tts-help" id="tts-spoken-warning" hidden></p>
+          </div>
+          <div class="tts-actions" hidden>
+            <button class="primary-button tts-generate-button" id="tts-generate" type="button"><span>Sinh giọng đọc WAV</span><span aria-hidden="true">→</span></button>
+            <a class="secondary-button tts-download" id="tts-download" hidden download="vieneu-tts.wav">Tải WAV</a>
+          </div>
+          <div class="tts-progress" id="tts-progress" role="status" aria-live="polite" hidden></div>
+          <audio id="tts-audio" class="tts-audio" controls preload="none" hidden></audio>
+          <section class="karaoke-studio" id="karaoke-studio" aria-labelledby="karaoke-heading" hidden>
+            <div class="karaoke-head">
+              <div>
+                <div class="section-kicker">VIDEO STUDIO · GHÉP FILE TÙY CHỌN</div>
+                <h3 id="karaoke-heading">Xuất video Karaoke từ ảnh và file giọng đọc</h3>
+                <p class="tts-help">Không cần nhập kịch bản hoặc tạo giọng trong ô biên tập. Chỉ cần ghép mỗi ảnh với một file giọng đọc; ứng dụng chỉ ghép hình ảnh và file giọng đọc; không tạo hoặc chèn phụ đề.</p>
+              </div>
+              <span class="karaoke-pill" id="karaoke-state">SẴN SÀNG CHỌN FILE</span>
+            </div>
+            <div class="karaoke-file-workspace">
+              <div class="karaoke-file-heading">
+                <div>
+                  <h4>Danh sách phân cảnh</h4>
+                  <p class="tts-help">Mỗi hàng là một cặp: 1 ảnh + 1 file thuyết minh. Thêm bao nhiêu phân cảnh tùy ý; thứ tự hàng là thứ tự xuất video.</p>
+                </div>
+                <span class="segment-count" id="karaoke-file-count">0/0 cặp hợp lệ</span>
+              </div>
+              <div class="karaoke-file-scenes" id="karaoke-file-scenes"></div>
+              <div class="karaoke-file-toolbar">
+                <button class="secondary-button" id="karaoke-add-scene" type="button">＋ Thêm phân cảnh</button>
+                <button class="primary-button" id="karaoke-export-files" type="button" disabled>▶ Xuất video Karaoke</button>
+                <input id="karaoke-transcribe-files" type="checkbox" hidden aria-hidden="true">
+              </div>
+              <p class="tts-help karaoke-file-status" id="karaoke-files-status" role="status" aria-live="polite">Chọn ít nhất một cặp ảnh và file giọng đọc để bật xuất video.</p>
+            </div>
+            <details class="karaoke-preview-details">
+              <summary>Xem trước từ WAV được tạo trong Studio giọng đọc (tùy chọn)</summary>
+              <div class="karaoke-preview" id="karaoke-preview" aria-live="polite">
+                <span class="karaoke-preview-label">XEM TRƯỚC KARAOKE</span>
+                <p id="karaoke-preview-text">Bản xem trước sẽ hiện khi tạo WAV từ kịch bản trong Studio giọng đọc.</p>
+              </div>
+            </details>
+            <video id="karaoke-bg-video" class="karaoke-hidden-video" muted loop playsinline></video>
+          </section>
+          <p class="tts-footnote">Các tác vụ tạo WAV riêng cho từng ảnh được quản lý trực tiếp trong phần phân cảnh phía trên.</p>
+        </div>
+      </section>
+
+      <section class="workflow-section" id="workflow" aria-labelledby="workflow-heading">
+        <div class="section-heading-row"><div><div class="section-kicker">CÁCH HOẠT ĐỘNG</div><h2 id="workflow-heading">Từ chủ đề đến bài viết tiềm năng</h2></div><span class="section-note">LỘ TRÌNH DỰ ÁN</span></div>
+        <div class="workflow-grid">
+          <article class="workflow-step"><span class="step-number">01</span><div class="step-icon" aria-hidden="true">⌕</div><h3>Tìm hoặc nhập link</h3><p>Khám phá theo chủ đề hoặc cung cấp sẵn các bài viết công khai.</p><span class="step-tag">SEARCH / PICK</span></article>
+          <article class="workflow-step"><span class="step-number">02</span><div class="step-icon" aria-hidden="true">▤</div><h3>Thu thập nội dung</h3><p>Đọc nội dung bài và số bình luận được chọn trong giới hạn cấu hình.</p><span class="step-tag">M2 · BACKEND</span></article>
+          <article class="workflow-step"><span class="step-number">03</span><div class="step-icon" aria-hidden="true">✳</div><h3>Chọn bài nổi bật</h3><p>Đánh giá và sắp xếp các bài theo tiêu chí chất lượng.</p><span class="step-tag">PICK / RANK</span></article>
+        </div>
+      </section>
+
+      <section class="actions-section" aria-labelledby="actions-heading">
+        <div class="section-heading-row"><div><div class="section-kicker">CÁC BƯỚC TIẾP THEO</div><h2 id="actions-heading">Studio nội dung</h2></div><span class="section-note">CÔNG CỤ CÓ THỂ DÙNG</span></div>
+        <div class="action-grid">
+          <button class="action-card" type="button" data-action="listen" hidden><span class="action-icon">♫</span><span class="action-text"><strong>Nghe thử</strong><small>Tạo WAV bằng VieNeu-TTS tự chọn CPU/GPU</small></span><span class="action-arrow">↗</span></button>
+          <button class="action-card" type="button" data-action="scrape"><span class="action-icon">▧</span><span class="action-text"><strong>Cào liệu</strong><small>Mở công cụ cào và xếp hạng link</small></span><span class="action-arrow">↗</span></button>
+          <button class="action-card" type="button" data-action="video"><span class="action-icon">▶</span><span class="action-text"><strong>Xuất video</strong><small>Tạo video dọc MP4 từ bài đã chọn</small></span><span class="action-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <footer class="footer"><span>THREADS DESK <span class="footer-dot">·</span> M2 + TTS</span><span>Chỉ xử lý nội dung công khai có thể truy cập.</span></footer>
+    </main>
+  </div>
+  <dialog class="app-settings-dialog" id="app-settings-dialog" aria-labelledby="app-settings-heading">
+    <form method="dialog" class="settings-dialog-shell">
+      <div class="settings-dialog-head">
+        <div><div class="section-kicker">LOCAL APP SETTINGS</div><h2 id="app-settings-heading">Cài đặt ứng dụng</h2><p>Thông tin được lưu trên máy đang chạy Threads Research Desk.</p></div>
+        <button class="settings-close" value="cancel" aria-label="Đóng cài đặt">×</button>
+      </div>
+      <section class="settings-block">
+        <h3>VieNeu Cloud API</h3>
+        <label class="settings-field" for="settings-api-key"><span>API key</span><textarea id="settings-api-key" rows="4" autocomplete="off" spellcheck="false" style="-webkit-text-security:disc" placeholder="Mỗi dòng một API key VieNeu. Các yêu cầu tạo WAV sẽ luân phiên qua các key."></textarea><small id="settings-api-key-state">Chưa kiểm tra trạng thái key.</small></label>
+        <div class="settings-inline-actions"><button class="secondary-button" id="settings-key-toggle" type="button">Hiện key</button><button class="secondary-button" id="settings-key-clear" type="button">Xóa toàn bộ key đã lưu</button></div>
+        <p class="settings-security-note">Mỗi dòng một key. Key được lưu trong file .env cục bộ; mỗi tác vụ tạo WAV được phân luồng luân phiên qua các key. Không đưa key vào ZIP chia sẻ.</p>
+        <div class="settings-inline-actions"><button class="secondary-button" id="settings-test-vieneu" type="button">Kiểm tra kết nối VieNeu</button><span id="settings-test-status" role="status" aria-live="polite"></span></div>
+      </section>
+      <section class="settings-block" id="local-voice-cloning-settings">
+        <h3>Voice Cloning · VieNeu chạy trên máy</h3>
+        <p class="settings-security-note">VieNeu v3 Turbo dùng đoạn tham chiếu 3–8 giây. Ứng dụng phân tích độ liên tục của tiếng nói, chọn đoạn ít khoảng lặng nhất và lưu hồ sơ trên máy. Với WAV được tạo trực tiếp từ TTS hoặc đã làm sạch, nên tắt khử nhiễu để giữ âm sắc và formant.</p>
+        <div class="settings-grid local-voice-upload-grid">
+          <label class="settings-field"><span>TÊN HỒ SƠ GIỌNG</span><input id="local-voice-name" type="text" maxlength="60" placeholder="Ví dụ: Giọng kể chuyện của tôi"></label>
+          <label class="settings-field"><span>FILE MẪU GIỌNG</span><input id="local-voice-file" type="file" accept=".wav,.flac,.ogg,.mp3,.m4a,.aac,.webm,audio/*"></label>
+        </div>
+        <label class="settings-check-row local-voice-clean-option"><input id="local-voice-clean" type="checkbox" checked><span><strong>Mẫu sạch / TTS tạo trực tiếp</strong><small>Không khử nhiễu khi clone · giữ chi tiết âm sắc, độ sáng và formant của mẫu</small></span></label>
+        <div class="settings-inline-actions"><button class="secondary-button" id="local-voice-add" type="button">+ Lưu hồ sơ giọng Local</button><span id="local-voice-status" role="status" aria-live="polite">Tải mẫu 52 giây cũng được; ứng dụng tự chọn đoạn tham chiếu tốt nhất tối đa 8 giây.</span></div>
+        <div class="local-voice-list" id="local-voice-list"><p class="settings-empty-note">Chưa có hồ sơ giọng nhân bản. Thêm một mẫu để dùng trong danh sách giọng Local.</p></div>
+      </section>
+      <section class="settings-block">
+        <h3>Cấu hình mặc định</h3>
+        <div class="settings-grid">
+          <label class="settings-field"><span>Engine giọng đọc</span><select id="settings-tts-provider"><option value="cloud">VieNeu Cloud V4</option><option value="local">VieNeu cục bộ</option></select></label>
+          <label class="settings-field"><span>Giọng đọc mặc định</span><input id="settings-tts-voice" type="text" maxlength="100" placeholder="Adam Tốp Tốp"></label>
+          <label class="settings-field"><span>Sắc thái giọng Local</span><select id="settings-tts-prosody"><option value="expressive">Biểu cảm cân bằng · kể chuyện (đề xuất)</option><option value="natural">Tự nhiên · ổn định</option></select><small>Áp dụng cho giọng clone Local. Bản cân bằng giữ cụm đọc dài hơn, ngắt theo dấu câu và thêm dấu chấm ở cuối đoạn thiếu dấu; ưu tiên nhịp tự nhiên và phát âm ổn định.</small></label>
+          <label class="settings-field"><span>Tiêu đề video</span><input id="settings-video-title" type="text" maxlength="100" placeholder="Để trống nếu không cần"></label>
+          <label class="settings-field"><span>Chữ thương hiệu</span><input id="settings-video-brand" type="text" maxlength="40" placeholder="THREADS DESK"></label>
+          <label class="settings-field"><span>Mẫu nhãn phân cảnh</span><input id="settings-video-scene-template" type="text" maxlength="80" placeholder="{type} {current}/{total}"></label>
+          <label class="settings-field"><span>Tốc độ khung hình</span><select id="settings-video-fps"><option value="30">30 FPS · ổn định</option><option value="60">60 FPS · máy khỏe</option></select></label>
+          <label class="settings-field"><span>Chất lượng mã hóa</span><select id="settings-video-quality"><option value="balanced">Cân bằng</option><option value="high">Cao</option></select></label>
+          <label class="settings-field"><span>Zoom timeline (%)</span><input id="settings-editor-zoom" type="number" min="50" max="200" step="10"></label>
+        </div>
+      </section>
+      <div class="settings-dialog-footer"><span id="settings-save-status" role="status" aria-live="polite">Cấu hình tự lưu khi bấm nút lưu.</span><button class="primary-button" id="settings-save" type="button">Lưu tất cả cài đặt</button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
