@@ -1,0 +1,43 @@
+{
+  "_status": "post: đọc từ JSON nhúng của trang (đã kiểm với 1 bản chụp thật 17/11/2026); search_hit: vẫn là selector đoán, chưa có HTML tìm kiếm khi đã đăng nhập",
+  "_note": "Threads không dùng data-testid; dữ liệu bài và trả lời nằm trong các thẻ <script type=\"application/json\">. Sửa file này khi Threads đổi giao diện.",
+  "post_page": {
+    "canonical": "link[rel='canonical']"
+  },
+  "search_hit": {
+    "container": "[data-testid='search-result']",
+    "link": "a[data-testid='post-link']",
+    "username": "[data-testid='username']",
+    "text": "[data-testid='post-text']",
+    "likes": "[data-testid='like-count']",
+    "replies": "[data-testid='reply-count']",
+    "posted_at": "time",
+    "images": "img[data-testid='post-image']"
+  },
+  "block_markers": {
+    "login_wall": {
+      "selectors": [
+        "[data-testid='login-wall']"
+      ],
+      "texts": [
+        "Log in or sign up for Threads",
+        "Log in to continue",
+        "Đăng nhập để xem thêm"
+      ]
+    },
+    "private": {
+      "selectors": [],
+      "texts": [
+        "This account is private",
+        "Tài khoản này ở chế độ riêng tư"
+      ]
+    },
+    "blocked": {
+      "selectors": [],
+      "texts": [
+        "Rate limit exceeded",
+        "Bạn đã gửi quá nhiều yêu cầu"
+      ]
+    }
+  }
+}

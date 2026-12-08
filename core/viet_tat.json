@@ -1,0 +1,3894 @@
+{
+  "rules": [
+    {
+      "pattern": "dcm|đcm|dcmm|đcmm|d\\.c\\.m|đ\\.c\\.m|d\\-c\\-m|đ\\-c\\-m|d_c_m|đ_c_m|d\\ c\\ m|đ\\ c\\ m|d!c!m|đ!c!m|d\\*cm|đ\\*cm|dcmn|đcmn|dcmnl|đcmnl",
+      "read": "đờ cờ mờ",
+      "enabled": true
+    },
+    {
+      "pattern": "dm|đm|d\\.m|đ\\.m|d\\-m|đ\\-m|d_m|đ_m|d\\ m|đ\\ m|d!m|đ!m",
+      "read": "đờ mờ",
+      "enabled": true
+    },
+    {
+      "pattern": "dmm|đmm|d\\.m\\.m|đ\\.m\\.m|d\\-m\\-m|đ\\-m\\-m|d\\ m\\ m|đ\\ m\\ m|dmmm|đmmm",
+      "read": "đờ mờ mờ",
+      "enabled": true
+    },
+    {
+      "pattern": "dkm|đkm|d\\.k\\.m|đ\\.k\\.m|d\\-k\\-m|đ\\-k\\-m|d\\ k\\ m|đ\\ k\\ m|d!k!m|đ!k!m",
+      "read": "đờ kờ mờ",
+      "enabled": true
+    },
+    {
+      "pattern": "dkmn|đkmn|dkmnl|đkmnl",
+      "read": "đờ kờ mờ nờ",
+      "enabled": true
+    },
+    {
+      "pattern": "vkl|v\\.k\\.l|v\\-k\\-l|v_k_l|v\\ k\\ l|v!k!l",
+      "read": "vờ vờ lờ",
+      "enabled": true
+    },
+    {
+      "pattern": "vl|v\\.l|v\\-l|v_l|v\\ l|v!l",
+      "read": "vờ lờ",
+      "enabled": true
+    },
+    {
+      "pattern": "vcl|v\\.c\\.l|v\\-c\\-l|v_c_l|v\\ c\\ l|v!c!l|vch",
+      "read": "vờ cờ lờ",
+      "enabled": true
+    },
+    {
+      "pattern": "vcc|v\\.c\\.c|v\\ c\\ c",
+      "read": "vờ cờ cờ",
+      "enabled": true
+    },
+    {
+      "pattern": "cl|c\\.l|c\\-l|c_l|c\\ l",
+      "read": "cờ lờ",
+      "enabled": true
+    },
+    {
+      "pattern": "cc|c\\.c|c\\-c|c_c|c\\ c",
+      "read": "cờ cờ",
+      "enabled": true
+    },
+    {
+      "pattern": "clm|clmm|clmmm",
+      "read": "cờ lờ mờ",
+      "enabled": true
+    },
+    {
+      "pattern": "clg|clgt|clgtv|clgtmn",
+      "read": "cờ lờ gờ",
+      "enabled": true
+    },
+    {
+      "pattern": "cmnr|cmnl|cmnlr",
+      "read": "cờ mờ nờ rờ",
+      "enabled": true
+    },
+    {
+      "pattern": "sml|smlvl|smlvcl",
+      "read": "sờ mờ lờ",
+      "enabled": true
+    },
+    {
+      "pattern": "djt|đjt|dit|địt|d!t|đ!t|d\\.i\\.t|đ\\.i\\.t|d\\-i\\-t|đ\\-i\\-t",
+      "read": "đờ i tờ",
+      "enabled": true
+    },
+    {
+      "pattern": "du|đụ|d\\.u|đ\\.u|d\\-u|đ\\-u",
+      "read": "đờ u",
+      "enabled": true
+    },
+    {
+      "pattern": "duma|đuma|đụma|du\\ ma|đụ\\ má|du\\.ma|đụ\\.má",
+      "read": "đờ u mờ á",
+      "enabled": true
+    },
+    {
+      "pattern": "ditme|địtme|dit\\.me|địt\\.mẹ|djtme|đjtme|d!tme",
+      "read": "đờ i tờ mờ e",
+      "enabled": true
+    },
+    {
+      "pattern": "ditma|địtma|djtma|đụ\\ má",
+      "read": "đờ i tờ mờ á",
+      "enabled": true
+    },
+    {
+      "pattern": "ditm|đitm|d!tm",
+      "read": "đờ i tờ mờ",
+      "enabled": true
+    },
+    {
+      "pattern": "cac|cặc|c\\.a\\.c|c\\-a\\-c",
+      "read": "cờ ă cờ",
+      "enabled": true
+    },
+    {
+      "pattern": "lon|lồn|l\\.o\\.n|l\\-o\\-n",
+      "read": "lờ ô nờ",
+      "enabled": true
+    },
+    {
+      "pattern": "cut|cứt|c\\.u\\.t|c\\-u\\-t",
+      "read": "cờ ư tờ",
+      "enabled": true
+    },
+    {
+      "pattern": "buoi|buồi|b\\.u\\.o\\.i|b\\-u\\-o\\-i",
+      "read": "bờ u ô i",
+      "enabled": true
+    },
+    {
+      "pattern": "di|đĩ",
+      "read": "đờ i",
+      "enabled": true
+    },
+    {
+      "pattern": "dk|đk",
+      "read": "đờ kờ",
+      "enabled": true
+    },
+    {
+      "pattern": "wth",
+      "read": "vê kép tê ét",
+      "enabled": true
+    },
+    {
+      "pattern": "s[đd]{1,2}t",
+      "read": "số điện thoại",
+      "enabled": true
+    },
+    {
+      "pattern": "k+o+|k0|hok|khum|khumg|hông|hong|hem",
+      "read": "không",
+      "enabled": true
+    },
+    {
+      "pattern": "k",
+      "read": "không",
+      "enabled": true
+    },
+    {
+      "pattern": "[đd]c|đc|dc",
+      "read": "được",
+      "enabled": true
+    },
+    {
+      "pattern": "vs",
+      "read": "với",
+      "enabled": true
+    },
+    {
+      "pattern": "mn|mng",
+      "read": "mọi người",
+      "enabled": true
+    },
+    {
+      "pattern": "ib|inbox",
+      "read": "nhắn tin riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "rep|reply|trl|tl",
+      "read": "trả lời",
+      "enabled": true
+    },
+    {
+      "pattern": "tks|thx|thanks|thankyou",
+      "read": "cảm ơn",
+      "enabled": true
+    },
+    {
+      "pattern": "cx|cg",
+      "read": "cũng",
+      "enabled": true
+    },
+    {
+      "pattern": "mik|mjk",
+      "read": "mình",
+      "enabled": true
+    },
+    {
+      "pattern": "j",
+      "read": "gì",
+      "enabled": true
+    },
+    {
+      "pattern": "z|dz|dzị|zậy",
+      "read": "vậy",
+      "enabled": true
+    },
+    {
+      "pattern": "ntn|ntnào|nthế",
+      "read": "như thế nào",
+      "enabled": true
+    },
+    {
+      "pattern": "trc|trcđó",
+      "read": "trước",
+      "enabled": true
+    },
+    {
+      "pattern": "nx",
+      "read": "nữa",
+      "enabled": true
+    },
+    {
+      "pattern": "qá|qa",
+      "read": "quá",
+      "enabled": true
+    },
+    {
+      "pattern": "nhìu",
+      "read": "nhiều",
+      "enabled": true
+    },
+    {
+      "pattern": "saoz|saozậy",
+      "read": "sao vậy",
+      "enabled": true
+    },
+    {
+      "pattern": "kute",
+      "read": "dễ thương",
+      "enabled": true
+    },
+    {
+      "pattern": "ns",
+      "read": "nói",
+      "enabled": true
+    },
+    {
+      "pattern": "nt",
+      "read": "nói thật",
+      "enabled": true
+    },
+    {
+      "pattern": "nc",
+      "read": "nói chuyện",
+      "enabled": true
+    },
+    {
+      "pattern": "r",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "mk|mik",
+      "read": "mình",
+      "enabled": true
+    },
+    {
+      "pattern": "bn",
+      "read": "bạn",
+      "enabled": true
+    },
+    {
+      "pattern": "bt",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "lm",
+      "read": "làm",
+      "enabled": true
+    },
+    {
+      "pattern": "ck",
+      "read": "chồng",
+      "enabled": true
+    },
+    {
+      "pattern": "vk",
+      "read": "vợ",
+      "enabled": true
+    },
+    {
+      "pattern": "t",
+      "read": "tao",
+      "enabled": true
+    },
+    {
+      "pattern": "v",
+      "read": "với",
+      "enabled": true
+    },
+    {
+      "pattern": "stt",
+      "read": "trạng thái hoặc bài đăng",
+      "enabled": true
+    },
+    {
+      "pattern": "cap",
+      "read": "chú thích",
+      "enabled": true
+    },
+    {
+      "pattern": "tt",
+      "read": "TikTok hoặc tương tác",
+      "enabled": true
+    },
+    {
+      "pattern": "ad|admin",
+      "read": "quản trị viên",
+      "enabled": true
+    },
+    {
+      "pattern": "cmt",
+      "read": "bình luận",
+      "enabled": true
+    },
+    {
+      "pattern": "avt|ava",
+      "read": "ảnh đại diện",
+      "enabled": true
+    },
+    {
+      "pattern": "acc",
+      "read": "tài khoản",
+      "enabled": true
+    },
+    {
+      "pattern": "sdt",
+      "read": "số điện thoại",
+      "enabled": true
+    },
+    {
+      "pattern": "kb",
+      "read": "kết bạn",
+      "enabled": true
+    },
+    {
+      "pattern": "add",
+      "read": "thêm bạn",
+      "enabled": true
+    },
+    {
+      "pattern": "fl|follow",
+      "read": "theo dõi",
+      "enabled": true
+    },
+    {
+      "pattern": "unf|unfollow",
+      "read": "bỏ theo dõi",
+      "enabled": true
+    },
+    {
+      "pattern": "fb",
+      "read": "Facebook",
+      "enabled": true
+    },
+    {
+      "pattern": "ig|ins",
+      "read": "Instagram",
+      "enabled": true
+    },
+    {
+      "pattern": "yt",
+      "read": "YouTube",
+      "enabled": true
+    },
+    {
+      "pattern": "fyp",
+      "read": "for you page",
+      "enabled": true
+    },
+    {
+      "pattern": "pov",
+      "read": "point of view",
+      "enabled": true
+    },
+    {
+      "pattern": "grwm",
+      "read": "get ready with me",
+      "enabled": true
+    },
+    {
+      "pattern": "mxh",
+      "read": "mạng xã hội",
+      "enabled": true
+    },
+    {
+      "pattern": "klq",
+      "read": "không liên quan",
+      "enabled": true
+    },
+    {
+      "pattern": "qtqd|qtqđ",
+      "read": "quá trời quá đất",
+      "enabled": true
+    },
+    {
+      "pattern": "g9",
+      "read": "chúc ngủ ngon",
+      "enabled": true
+    },
+    {
+      "pattern": "fa|f\\.a\\.",
+      "read": "độc thân",
+      "enabled": true
+    },
+    {
+      "pattern": "bff",
+      "read": "bạn thân",
+      "enabled": true
+    },
+    {
+      "pattern": "pr",
+      "read": "quảng bá",
+      "enabled": true
+    },
+    {
+      "pattern": "sub",
+      "read": "subscription",
+      "enabled": true
+    },
+    {
+      "pattern": "rt",
+      "read": "đăng lại",
+      "enabled": true
+    },
+    {
+      "pattern": "pm",
+      "read": "tin nhắn riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "in4|info",
+      "read": "thông tin",
+      "enabled": true
+    },
+    {
+      "pattern": "đt|dt",
+      "read": "điện thoại",
+      "enabled": true
+    },
+    {
+      "pattern": "btw",
+      "read": "by the way",
+      "enabled": true
+    },
+    {
+      "pattern": "omg",
+      "read": "oh my God",
+      "enabled": true
+    },
+    {
+      "pattern": "sr|sry",
+      "read": "xin lỗi",
+      "enabled": true
+    },
+    {
+      "pattern": "kl",
+      "read": "kết luận",
+      "enabled": true
+    },
+    {
+      "pattern": "ib mn|ib mng",
+      "read": "nhắn tin cho mọi người",
+      "enabled": true
+    },
+    {
+      "pattern": ":\\)+|=\\)+|xD|XD",
+      "read": "cười",
+      "enabled": true
+    },
+    {
+      "pattern": ":\\(\\(+|=\\(\\(+",
+      "read": "buồn",
+      "enabled": true
+    },
+    {
+      "pattern": "huhu",
+      "read": "hu hu",
+      "enabled": true
+    },
+    {
+      "pattern": "haha|hahaha",
+      "read": "ha ha",
+      "enabled": true
+    },
+    {
+      "pattern": "oki|okie",
+      "read": "ô kê",
+      "enabled": true
+    },
+    {
+      "pattern": "ok",
+      "read": "ô kê",
+      "enabled": true
+    },
+    {
+      "pattern": "kkk|kkkk+",
+      "read": "cười",
+      "enabled": true
+    },
+    {
+      "pattern": "inb|inboxx",
+      "read": "nhắn tin riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "nyc",
+      "read": "người yêu cũ",
+      "enabled": true
+    },
+    {
+      "pattern": "ny",
+      "read": "người yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "cr",
+      "read": "crush",
+      "enabled": true
+    },
+    {
+      "pattern": "cfs",
+      "read": "tâm sự ẩn danh",
+      "enabled": true
+    },
+    {
+      "pattern": "kbt",
+      "read": "không biết",
+      "enabled": true
+    },
+    {
+      "pattern": "kbh",
+      "read": "không bao giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "chx",
+      "read": "chưa",
+      "enabled": true
+    },
+    {
+      "pattern": "đg|dg",
+      "read": "đang",
+      "enabled": true
+    },
+    {
+      "pattern": "ms",
+      "read": "Microsoft",
+      "enabled": true
+    },
+    {
+      "pattern": "thui|thoy",
+      "read": "thôi",
+      "enabled": true
+    },
+    {
+      "pattern": "ròi|zòi",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "qtam",
+      "read": "quan tâm",
+      "enabled": true
+    },
+    {
+      "pattern": "qtr|qtrong",
+      "read": "quan trọng",
+      "enabled": true
+    },
+    {
+      "pattern": "ae|a/e",
+      "read": "anh em",
+      "enabled": true
+    },
+    {
+      "pattern": "op",
+      "read": "original poster",
+      "enabled": true
+    },
+    {
+      "pattern": "irl",
+      "read": "in real life",
+      "enabled": true
+    },
+    {
+      "pattern": "ama",
+      "read": "ask me anything",
+      "enabled": true
+    },
+    {
+      "pattern": "dm|dms",
+      "read": "tin nhắn riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "ootd",
+      "read": "outfit of the day",
+      "enabled": true
+    },
+    {
+      "pattern": "gr",
+      "read": "group",
+      "enabled": true
+    },
+    {
+      "pattern": "seeding",
+      "read": "gieo tương tác",
+      "enabled": true
+    },
+    {
+      "pattern": "flop",
+      "read": "không đạt tương tác",
+      "enabled": true
+    },
+    {
+      "pattern": "check var",
+      "read": "kiểm tra thông tin",
+      "enabled": true
+    },
+    {
+      "pattern": "vjp|vip pro",
+      "read": "rất xịn",
+      "enabled": true
+    },
+    {
+      "pattern": "idk",
+      "read": "I do not know",
+      "enabled": true
+    },
+    {
+      "pattern": "imo|imho",
+      "read": "theo ý kiến của tôi",
+      "enabled": true
+    },
+    {
+      "pattern": "tbh",
+      "read": "to be honest",
+      "enabled": true
+    },
+    {
+      "pattern": "ngl",
+      "read": "not gonna lie",
+      "enabled": true
+    },
+    {
+      "pattern": "rn",
+      "read": "right now",
+      "enabled": true
+    },
+    {
+      "pattern": "lmk",
+      "read": "let me know",
+      "enabled": true
+    },
+    {
+      "pattern": "hmu",
+      "read": "hit me up",
+      "enabled": true
+    },
+    {
+      "pattern": "brb",
+      "read": "be right back",
+      "enabled": true
+    },
+    {
+      "pattern": "afk",
+      "read": "away from keyboard",
+      "enabled": true
+    },
+    {
+      "pattern": "icymi",
+      "read": "in case you missed it",
+      "enabled": true
+    },
+    {
+      "pattern": "fomo",
+      "read": "fear of missing out",
+      "enabled": true
+    },
+    {
+      "pattern": "fyi",
+      "read": "for your information",
+      "enabled": true
+    },
+    {
+      "pattern": "asap",
+      "read": "as soon as possible",
+      "enabled": true
+    },
+    {
+      "pattern": "np",
+      "read": "no problem",
+      "enabled": true
+    },
+    {
+      "pattern": "nvm",
+      "read": "never mind",
+      "enabled": true
+    },
+    {
+      "pattern": "wip",
+      "read": "work in progress",
+      "enabled": true
+    },
+    {
+      "pattern": "kol",
+      "read": "key opinion leader",
+      "enabled": true
+    },
+    {
+      "pattern": "koc",
+      "read": "key opinion consumer",
+      "enabled": true
+    },
+    {
+      "pattern": "ugc",
+      "read": "user generated content",
+      "enabled": true
+    },
+    {
+      "pattern": "ctv",
+      "read": "cộng tác viên",
+      "enabled": true
+    },
+    {
+      "pattern": "bts",
+      "read": "behind the scenes",
+      "enabled": true
+    },
+    {
+      "pattern": "oomf",
+      "read": "one of my followers",
+      "enabled": true
+    },
+    {
+      "pattern": "mutuals",
+      "read": "những người theo dõi lẫn nhau",
+      "enabled": true
+    },
+    {
+      "pattern": "stan",
+      "read": "người hâm mộ cuồng nhiệt",
+      "enabled": true
+    },
+    {
+      "pattern": "atsm",
+      "read": "ảo tưởng sức mạnh",
+      "enabled": true
+    },
+    {
+      "pattern": "ahbp",
+      "read": "anh hùng bàn phím",
+      "enabled": true
+    },
+    {
+      "pattern": "hppd",
+      "read": "chúc mừng sinh nhật",
+      "enabled": true
+    },
+    {
+      "pattern": "vđ",
+      "read": "vấn đề",
+      "enabled": true
+    },
+    {
+      "pattern": "sml",
+      "read": "sờ mờ lờ",
+      "enabled": true
+    },
+    {
+      "pattern": "clg",
+      "read": "cờ lờ gờ",
+      "enabled": true
+    },
+    {
+      "pattern": "gato",
+      "read": "ghen ăn tức ở",
+      "enabled": true
+    },
+    {
+      "pattern": "cmnr",
+      "read": "cờ mờ nờ rờ",
+      "enabled": true
+    },
+    {
+      "pattern": "lmao",
+      "read": "laughing my ass off",
+      "enabled": true
+    },
+    {
+      "pattern": "smh",
+      "read": "shaking my head",
+      "enabled": true
+    },
+    {
+      "pattern": "fr",
+      "read": "thật đấy",
+      "enabled": true
+    },
+    {
+      "pattern": "ikr",
+      "read": "I know, right",
+      "enabled": true
+    },
+    {
+      "pattern": "iykyk",
+      "read": "if you know, you know",
+      "enabled": true
+    },
+    {
+      "pattern": "istg",
+      "read": "tôi thề",
+      "enabled": true
+    },
+    {
+      "pattern": "idc",
+      "read": "I do not care",
+      "enabled": true
+    },
+    {
+      "pattern": "omw",
+      "read": "on my way",
+      "enabled": true
+    },
+    {
+      "pattern": "wyd",
+      "read": "what are you doing",
+      "enabled": true
+    },
+    {
+      "pattern": "wbu",
+      "read": "what about you",
+      "enabled": true
+    },
+    {
+      "pattern": "ttyl",
+      "read": "talk to you later",
+      "enabled": true
+    },
+    {
+      "pattern": "tmi",
+      "read": "too much information",
+      "enabled": true
+    },
+    {
+      "pattern": "qrt",
+      "read": "quote repost",
+      "enabled": true
+    },
+    {
+      "pattern": "pfp",
+      "read": "profile picture",
+      "enabled": true
+    },
+    {
+      "pattern": "tbf",
+      "read": "công bằng mà nói",
+      "enabled": true
+    },
+    {
+      "pattern": "ofc",
+      "read": "tất nhiên",
+      "enabled": true
+    },
+    {
+      "pattern": "tbt",
+      "read": "throwback Thursday",
+      "enabled": true
+    },
+    {
+      "pattern": "psa",
+      "read": "public service announcement",
+      "enabled": true
+    },
+    {
+      "pattern": "cfbr",
+      "read": "comment for better reach",
+      "enabled": true
+    },
+    {
+      "pattern": "npc",
+      "read": "nhân vật không có suy nghĩ riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "flex",
+      "read": "khoe",
+      "enabled": true
+    },
+    {
+      "pattern": "delulu",
+      "read": "ảo tưởng",
+      "enabled": true
+    },
+    {
+      "pattern": "rizz",
+      "read": "sức hút khi tán tỉnh",
+      "enabled": true
+    },
+    {
+      "pattern": "slay",
+      "read": "rất xuất sắc",
+      "enabled": true
+    },
+    {
+      "pattern": "ratio",
+      "read": "bài bị phản hồi tiêu cực nhiều hơn lượt thích",
+      "enabled": true
+    },
+    {
+      "pattern": "sus",
+      "read": "đáng ngờ",
+      "enabled": true
+    },
+    {
+      "pattern": "cringe",
+      "read": "gây ngượng",
+      "enabled": true
+    },
+    {
+      "pattern": "lowkey",
+      "read": "một cách kín đáo",
+      "enabled": true
+    },
+    {
+      "pattern": "highkey",
+      "read": "một cách rõ ràng",
+      "enabled": true
+    },
+    {
+      "pattern": "goat",
+      "read": "vĩ đại nhất mọi thời",
+      "enabled": true
+    },
+    {
+      "pattern": "lol",
+      "read": "laughing out loud",
+      "enabled": true
+    },
+    {
+      "pattern": "wtf",
+      "read": "vê kép tê ép",
+      "enabled": true
+    },
+    {
+      "pattern": "biet",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "bít",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "bit",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "bik",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "bjt",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "bjk",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "bít\\ r",
+      "read": "biết",
+      "enabled": true
+    },
+    {
+      "pattern": "ko\\ bt",
+      "read": "không biết",
+      "enabled": true
+    },
+    {
+      "pattern": "k0\\ bt",
+      "read": "không biết",
+      "enabled": true
+    },
+    {
+      "pattern": "kh\\ bt",
+      "read": "không biết",
+      "enabled": true
+    },
+    {
+      "pattern": "khong\\ biet",
+      "read": "không biết",
+      "enabled": true
+    },
+    {
+      "pattern": "k\\ biet",
+      "read": "không biết",
+      "enabled": true
+    },
+    {
+      "pattern": "chưa\\ z",
+      "read": "chưa",
+      "enabled": true
+    },
+    {
+      "pattern": "chưa\\ d",
+      "read": "chưa",
+      "enabled": true
+    },
+    {
+      "pattern": "chua",
+      "read": "chưa",
+      "enabled": true
+    },
+    {
+      "pattern": "rùi",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "roài",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "ròi",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "r\\ oy",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "ròy",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "òi",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "ồi",
+      "read": "rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "thui",
+      "read": "thôi",
+      "enabled": true
+    },
+    {
+      "pattern": "thoy",
+      "read": "thôi",
+      "enabled": true
+    },
+    {
+      "pattern": "thôy",
+      "read": "thôi",
+      "enabled": true
+    },
+    {
+      "pattern": "thôiii",
+      "read": "thôi",
+      "enabled": true
+    },
+    {
+      "pattern": "thik",
+      "read": "thích",
+      "enabled": true
+    },
+    {
+      "pattern": "thjk",
+      "read": "thích",
+      "enabled": true
+    },
+    {
+      "pattern": "thix",
+      "read": "thích",
+      "enabled": true
+    },
+    {
+      "pattern": "thíchh",
+      "read": "thích",
+      "enabled": true
+    },
+    {
+      "pattern": "mún",
+      "read": "muốn",
+      "enabled": true
+    },
+    {
+      "pattern": "moun",
+      "read": "muốn",
+      "enabled": true
+    },
+    {
+      "pattern": "muốnn",
+      "read": "muốn",
+      "enabled": true
+    },
+    {
+      "pattern": "iu",
+      "read": "yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "iuu",
+      "read": "yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "iêu",
+      "read": "yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "yeu",
+      "read": "yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "yew",
+      "read": "yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "nhìu\\ lắm",
+      "read": "nhiều",
+      "enabled": true
+    },
+    {
+      "pattern": "đg",
+      "read": "đang",
+      "enabled": true
+    },
+    {
+      "pattern": "dg",
+      "read": "đang",
+      "enabled": true
+    },
+    {
+      "pattern": "đag",
+      "read": "đang",
+      "enabled": true
+    },
+    {
+      "pattern": "đann",
+      "read": "đang",
+      "enabled": true
+    },
+    {
+      "pattern": "hnay",
+      "read": "hôm nay",
+      "enabled": true
+    },
+    {
+      "pattern": "h\\.nay",
+      "read": "hôm nay",
+      "enabled": true
+    },
+    {
+      "pattern": "hom\\ nay",
+      "read": "hôm nay",
+      "enabled": true
+    },
+    {
+      "pattern": "hqa",
+      "read": "hôm qua",
+      "enabled": true
+    },
+    {
+      "pattern": "hum\\ qua",
+      "read": "hôm qua",
+      "enabled": true
+    },
+    {
+      "pattern": "hum\\ wa",
+      "read": "hôm qua",
+      "enabled": true
+    },
+    {
+      "pattern": "hom\\ wa",
+      "read": "hôm qua",
+      "enabled": true
+    },
+    {
+      "pattern": "ngmai",
+      "read": "ngày mai",
+      "enabled": true
+    },
+    {
+      "pattern": "nmai",
+      "read": "ngày mai",
+      "enabled": true
+    },
+    {
+      "pattern": "bh",
+      "read": "bây giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "bi\\ h",
+      "read": "bây giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "bi\\ giờ",
+      "read": "bây giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "bjo",
+      "read": "bây giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "bjờ",
+      "read": "bây giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "bg",
+      "read": "bao giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "baoh",
+      "read": "bao giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "bao\\ h",
+      "read": "bao giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "ntn",
+      "read": "như thế nào",
+      "enabled": true
+    },
+    {
+      "pattern": "ntnào",
+      "read": "như thế nào",
+      "enabled": true
+    },
+    {
+      "pattern": "như\\ nào",
+      "read": "như thế nào",
+      "enabled": true
+    },
+    {
+      "pattern": "ts",
+      "read": "tại sao",
+      "enabled": true
+    },
+    {
+      "pattern": "t\\.sao",
+      "read": "tại sao",
+      "enabled": true
+    },
+    {
+      "pattern": "tại\\ shao",
+      "read": "tại sao",
+      "enabled": true
+    },
+    {
+      "pattern": "zậy",
+      "read": "vậy",
+      "enabled": true
+    },
+    {
+      "pattern": "zay",
+      "read": "vậy",
+      "enabled": true
+    },
+    {
+      "pattern": "dzay",
+      "read": "vậy",
+      "enabled": true
+    },
+    {
+      "pattern": "dzậy",
+      "read": "vậy",
+      "enabled": true
+    },
+    {
+      "pattern": "vại",
+      "read": "vậy",
+      "enabled": true
+    },
+    {
+      "pattern": "thía",
+      "read": "thế",
+      "enabled": true
+    },
+    {
+      "pattern": "thế\\ à",
+      "read": "thế",
+      "enabled": true
+    },
+    {
+      "pattern": "thế\\ hả",
+      "read": "thế",
+      "enabled": true
+    },
+    {
+      "pattern": "giề",
+      "read": "gì",
+      "enabled": true
+    },
+    {
+      "pattern": "gì\\ z",
+      "read": "gì",
+      "enabled": true
+    },
+    {
+      "pattern": "gì\\ d",
+      "read": "gì",
+      "enabled": true
+    },
+    {
+      "pattern": "nch",
+      "read": "nói chuyện",
+      "enabled": true
+    },
+    {
+      "pattern": "nói\\ ch",
+      "read": "nói chuyện",
+      "enabled": true
+    },
+    {
+      "pattern": "noi\\ chuyen",
+      "read": "nói chuyện",
+      "enabled": true
+    },
+    {
+      "pattern": "nchung",
+      "read": "nói chung",
+      "enabled": true
+    },
+    {
+      "pattern": "ns\\ chung",
+      "read": "nói chung",
+      "enabled": true
+    },
+    {
+      "pattern": "bth",
+      "read": "bình thường",
+      "enabled": true
+    },
+    {
+      "pattern": "bthuong",
+      "read": "bình thường",
+      "enabled": true
+    },
+    {
+      "pattern": "btg",
+      "read": "bình thường",
+      "enabled": true
+    },
+    {
+      "pattern": "bthg",
+      "read": "bình thường",
+      "enabled": true
+    },
+    {
+      "pattern": "cũg",
+      "read": "cũng",
+      "enabled": true
+    },
+    {
+      "pattern": "cug",
+      "read": "cũng",
+      "enabled": true
+    },
+    {
+      "pattern": "cux",
+      "read": "cũng",
+      "enabled": true
+    },
+    {
+      "pattern": "cxg",
+      "read": "cũng",
+      "enabled": true
+    },
+    {
+      "pattern": "zới",
+      "read": "với",
+      "enabled": true
+    },
+    {
+      "pattern": "dzới",
+      "read": "với",
+      "enabled": true
+    },
+    {
+      "pattern": "ngta",
+      "read": "người ta",
+      "enabled": true
+    },
+    {
+      "pattern": "ngtao",
+      "read": "người ta",
+      "enabled": true
+    },
+    {
+      "pattern": "ngừi",
+      "read": "người",
+      "enabled": true
+    },
+    {
+      "pattern": "ng`,",
+      "read": "người",
+      "enabled": true
+    },
+    {
+      "pattern": "mng",
+      "read": "mọi người",
+      "enabled": true
+    },
+    {
+      "pattern": "mn\\ ơi",
+      "read": "mọi người",
+      "enabled": true
+    },
+    {
+      "pattern": "đc",
+      "read": "được",
+      "enabled": true
+    },
+    {
+      "pattern": "dc",
+      "read": "được",
+      "enabled": true
+    },
+    {
+      "pattern": "đượccc",
+      "read": "được",
+      "enabled": true
+    },
+    {
+      "pattern": "khoc",
+      "read": "khóc",
+      "enabled": true
+    },
+    {
+      "pattern": "khóc\\ hic",
+      "read": "khóc",
+      "enabled": true
+    },
+    {
+      "pattern": "bùn",
+      "read": "buồn",
+      "enabled": true
+    },
+    {
+      "pattern": "bùn\\ quá",
+      "read": "buồn",
+      "enabled": true
+    },
+    {
+      "pattern": "vuii",
+      "read": "vui",
+      "enabled": true
+    },
+    {
+      "pattern": "vuizz",
+      "read": "vui",
+      "enabled": true
+    },
+    {
+      "pattern": "đjp",
+      "read": "đẹp",
+      "enabled": true
+    },
+    {
+      "pattern": "đệp",
+      "read": "đẹp",
+      "enabled": true
+    },
+    {
+      "pattern": "đẹpp",
+      "read": "đẹp",
+      "enabled": true
+    },
+    {
+      "pattern": "xink",
+      "read": "xinh",
+      "enabled": true
+    },
+    {
+      "pattern": "xynh",
+      "read": "xinh",
+      "enabled": true
+    },
+    {
+      "pattern": "xinhh",
+      "read": "xinh",
+      "enabled": true
+    },
+    {
+      "pattern": "dth",
+      "read": "dễ thương",
+      "enabled": true
+    },
+    {
+      "pattern": "dễ\\ thươg",
+      "read": "dễ thương",
+      "enabled": true
+    },
+    {
+      "pattern": "cute",
+      "read": "dễ thương",
+      "enabled": true
+    },
+    {
+      "pattern": "đág\\ iu",
+      "read": "đáng yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "đáng\\ iêu",
+      "read": "đáng yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "khủngg",
+      "read": "khủng",
+      "enabled": true
+    },
+    {
+      "pattern": "khủng\\ qué",
+      "read": "khủng",
+      "enabled": true
+    },
+    {
+      "pattern": "qá",
+      "read": "quá",
+      "enabled": true
+    },
+    {
+      "pattern": "qúa",
+      "read": "quá",
+      "enabled": true
+    },
+    {
+      "pattern": "wa",
+      "read": "quá",
+      "enabled": true
+    },
+    {
+      "pattern": "wá",
+      "read": "quá",
+      "enabled": true
+    },
+    {
+      "pattern": "lém",
+      "read": "lắm",
+      "enabled": true
+    },
+    {
+      "pattern": "lém\\ á",
+      "read": "lắm",
+      "enabled": true
+    },
+    {
+      "pattern": "lém\\ luôn",
+      "read": "lắm",
+      "enabled": true
+    },
+    {
+      "pattern": "nhá",
+      "read": "nhé",
+      "enabled": true
+    },
+    {
+      "pattern": "nhaaa",
+      "read": "nhé",
+      "enabled": true
+    },
+    {
+      "pattern": "nhaa",
+      "read": "nha",
+      "enabled": true
+    },
+    {
+      "pattern": "nhah",
+      "read": "nha",
+      "enabled": true
+    },
+    {
+      "pattern": "e\\ iu",
+      "read": "em",
+      "enabled": true
+    },
+    {
+      "pattern": "a\\ iu",
+      "read": "anh",
+      "enabled": true
+    },
+    {
+      "pattern": "mik",
+      "read": "mình",
+      "enabled": true
+    },
+    {
+      "pattern": "mjk",
+      "read": "mình",
+      "enabled": true
+    },
+    {
+      "pattern": "mềnh",
+      "read": "mình",
+      "enabled": true
+    },
+    {
+      "pattern": "bợn",
+      "read": "bạn",
+      "enabled": true
+    },
+    {
+      "pattern": "bẹn",
+      "read": "bạn",
+      "enabled": true
+    },
+    {
+      "pattern": "cj",
+      "read": "chị",
+      "enabled": true
+    },
+    {
+      "pattern": "chj",
+      "read": "chị",
+      "enabled": true
+    },
+    {
+      "pattern": "a\\ ấy",
+      "read": "anh ấy",
+      "enabled": true
+    },
+    {
+      "pattern": "a\\ ý",
+      "read": "anh ấy",
+      "enabled": true
+    },
+    {
+      "pattern": "c\\ ấy",
+      "read": "cô ấy",
+      "enabled": true
+    },
+    {
+      "pattern": "c\\ ý",
+      "read": "cô ấy",
+      "enabled": true
+    },
+    {
+      "pattern": "ng\\ iu",
+      "read": "người yêu",
+      "enabled": true
+    },
+    {
+      "pattern": "crushh",
+      "read": "crush",
+      "enabled": true
+    },
+    {
+      "pattern": "bestie",
+      "read": "bạn thân",
+      "enabled": true
+    },
+    {
+      "pattern": "besty",
+      "read": "bạn thân",
+      "enabled": true
+    },
+    {
+      "pattern": "hen\\ ho",
+      "read": "hẹn hò",
+      "enabled": true
+    },
+    {
+      "pattern": "hẹnho",
+      "read": "hẹn hò",
+      "enabled": true
+    },
+    {
+      "pattern": "đi\\ chs",
+      "read": "đi chơi",
+      "enabled": true
+    },
+    {
+      "pattern": "đi\\ chơii",
+      "read": "đi chơi",
+      "enabled": true
+    },
+    {
+      "pattern": "ksao",
+      "read": "không sao",
+      "enabled": true
+    },
+    {
+      "pattern": "k\\ sao",
+      "read": "không sao",
+      "enabled": true
+    },
+    {
+      "pattern": "ko\\ sao",
+      "read": "không sao",
+      "enabled": true
+    },
+    {
+      "pattern": "kco",
+      "read": "không có",
+      "enabled": true
+    },
+    {
+      "pattern": "k\\ có",
+      "read": "không có",
+      "enabled": true
+    },
+    {
+      "pattern": "ko\\ có",
+      "read": "không có",
+      "enabled": true
+    },
+    {
+      "pattern": "có\\ ko",
+      "read": "có không",
+      "enabled": true
+    },
+    {
+      "pattern": "có\\ k",
+      "read": "có không",
+      "enabled": true
+    },
+    {
+      "pattern": "có\\ k0",
+      "read": "có không",
+      "enabled": true
+    },
+    {
+      "pattern": "đko",
+      "read": "đúng không",
+      "enabled": true
+    },
+    {
+      "pattern": "đúng\\ ko",
+      "read": "đúng không",
+      "enabled": true
+    },
+    {
+      "pattern": "đúng\\ k",
+      "read": "đúng không",
+      "enabled": true
+    },
+    {
+      "pattern": "dc\\ ko",
+      "read": "được không",
+      "enabled": true
+    },
+    {
+      "pattern": "đc\\ ko",
+      "read": "được không",
+      "enabled": true
+    },
+    {
+      "pattern": "được\\ k",
+      "read": "được không",
+      "enabled": true
+    },
+    {
+      "pattern": "bnhiu",
+      "read": "bao nhiêu",
+      "enabled": true
+    },
+    {
+      "pattern": "bao\\ nhieu",
+      "read": "bao nhiêu",
+      "enabled": true
+    },
+    {
+      "pattern": "mấy\\ h",
+      "read": "mấy giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "mấy\\ h\\ rồi",
+      "read": "mấy giờ",
+      "enabled": true
+    },
+    {
+      "pattern": "cm",
+      "read": "chúc mừng",
+      "enabled": true
+    },
+    {
+      "pattern": "chuc\\ mung",
+      "read": "chúc mừng",
+      "enabled": true
+    },
+    {
+      "pattern": "sn",
+      "read": "sinh nhật",
+      "enabled": true
+    },
+    {
+      "pattern": "snhat",
+      "read": "sinh nhật",
+      "enabled": true
+    },
+    {
+      "pattern": "cmsn",
+      "read": "chúc mừng sinh nhật",
+      "enabled": true
+    },
+    {
+      "pattern": "chuc\\ mung\\ sinh\\ nhat",
+      "read": "chúc mừng sinh nhật",
+      "enabled": true
+    },
+    {
+      "pattern": "camon",
+      "read": "cảm ơn",
+      "enabled": true
+    },
+    {
+      "pattern": "cmon",
+      "read": "cảm ơn",
+      "enabled": true
+    },
+    {
+      "pattern": "cảmơn",
+      "read": "cảm ơn",
+      "enabled": true
+    },
+    {
+      "pattern": "cám\\ ơn",
+      "read": "cảm ơn",
+      "enabled": true
+    },
+    {
+      "pattern": "xl",
+      "read": "xin lỗi",
+      "enabled": true
+    },
+    {
+      "pattern": "xinloi",
+      "read": "xin lỗi",
+      "enabled": true
+    },
+    {
+      "pattern": "sory",
+      "read": "xin lỗi",
+      "enabled": true
+    },
+    {
+      "pattern": "sorryy",
+      "read": "xin lỗi",
+      "enabled": true
+    },
+    {
+      "pattern": "tmb",
+      "read": "tạm biệt",
+      "enabled": true
+    },
+    {
+      "pattern": "tạm\\ biet",
+      "read": "tạm biệt",
+      "enabled": true
+    },
+    {
+      "pattern": "bye\\ bye",
+      "read": "tạm biệt",
+      "enabled": true
+    },
+    {
+      "pattern": "bb\\ nha",
+      "read": "tạm biệt nhé",
+      "enabled": true
+    },
+    {
+      "pattern": "pp\\ nha",
+      "read": "tạm biệt nhé",
+      "enabled": true
+    },
+    {
+      "pattern": "dy",
+      "read": "đồng ý",
+      "enabled": true
+    },
+    {
+      "pattern": "đ\\ ý",
+      "read": "đồng ý",
+      "enabled": true
+    },
+    {
+      "pattern": "kdy",
+      "read": "không đồng ý",
+      "enabled": true
+    },
+    {
+      "pattern": "ko\\ đồng\\ ý",
+      "read": "không đồng ý",
+      "enabled": true
+    },
+    {
+      "pattern": "thật\\ hk",
+      "read": "thật không",
+      "enabled": true
+    },
+    {
+      "pattern": "thật\\ hông",
+      "read": "thật không",
+      "enabled": true
+    },
+    {
+      "pattern": "hìnhu",
+      "read": "hình như",
+      "enabled": true
+    },
+    {
+      "pattern": "hinh\\ nhu",
+      "read": "hình như",
+      "enabled": true
+    },
+    {
+      "pattern": "ch\\ hạn",
+      "read": "chẳng hạn",
+      "enabled": true
+    },
+    {
+      "pattern": "chẳnghạn",
+      "read": "chẳng hạn",
+      "enabled": true
+    },
+    {
+      "pattern": "vd",
+      "read": "ví dụ",
+      "enabled": true
+    },
+    {
+      "pattern": "ví\\ dụ\\ như",
+      "read": "ví dụ",
+      "enabled": true
+    },
+    {
+      "pattern": "nói\\ thậtt",
+      "read": "nói thật",
+      "enabled": true
+    },
+    {
+      "pattern": "nói\\ dói",
+      "read": "nói dối",
+      "enabled": true
+    },
+    {
+      "pattern": "noi\\ doi",
+      "read": "nói dối",
+      "enabled": true
+    },
+    {
+      "pattern": "tnhiên",
+      "read": "tự nhiên",
+      "enabled": true
+    },
+    {
+      "pattern": "tuhien",
+      "read": "tự nhiên",
+      "enabled": true
+    },
+    {
+      "pattern": "blâu",
+      "read": "bao lâu",
+      "enabled": true
+    },
+    {
+      "pattern": "bao\\ lâu\\ r",
+      "read": "bao lâu",
+      "enabled": true
+    },
+    {
+      "pattern": "1\\ chút",
+      "read": "một chút",
+      "enabled": true
+    },
+    {
+      "pattern": "1chut",
+      "read": "một chút",
+      "enabled": true
+    },
+    {
+      "pattern": "1\\ tí",
+      "read": "một tí",
+      "enabled": true
+    },
+    {
+      "pattern": "1ti",
+      "read": "một tí",
+      "enabled": true
+    },
+    {
+      "pattern": "mth",
+      "read": "mọi thứ",
+      "enabled": true
+    },
+    {
+      "pattern": "mọi\\ th",
+      "read": "mọi thứ",
+      "enabled": true
+    },
+    {
+      "pattern": "troi\\ oi",
+      "read": "trời ơi",
+      "enabled": true
+    },
+    {
+      "pattern": "tr\\ ơi",
+      "read": "trời ơi",
+      "enabled": true
+    },
+    {
+      "pattern": "chời\\ ơi",
+      "read": "trời ơi",
+      "enabled": true
+    },
+    {
+      "pattern": "ôi\\ dồi",
+      "read": "ôi trời",
+      "enabled": true
+    },
+    {
+      "pattern": "ui\\ trời",
+      "read": "ôi trời",
+      "enabled": true
+    },
+    {
+      "pattern": "k\\ thể",
+      "read": "không thể",
+      "enabled": true
+    },
+    {
+      "pattern": "ko\\ thể",
+      "read": "không thể",
+      "enabled": true
+    },
+    {
+      "pattern": "khum\\ thể",
+      "read": "không thể",
+      "enabled": true
+    },
+    {
+      "pattern": "đr",
+      "read": "đúng rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "dung\\ roi",
+      "read": "đúng rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "đúng\\ r",
+      "read": "đúng rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "srồi",
+      "read": "sai rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "sai\\ r",
+      "read": "sai rồi",
+      "enabled": true
+    },
+    {
+      "pattern": "đợi\\ tí",
+      "read": "chờ chút",
+      "enabled": true
+    },
+    {
+      "pattern": "đợi\\ xíu",
+      "read": "chờ chút",
+      "enabled": true
+    },
+    {
+      "pattern": "1\\ mik",
+      "read": "một mình",
+      "enabled": true
+    },
+    {
+      "pattern": "1\\ mình",
+      "read": "một mình",
+      "enabled": true
+    },
+    {
+      "pattern": "bgồm",
+      "read": "bao gồm",
+      "enabled": true
+    },
+    {
+      "pattern": "qt",
+      "read": "quan trọng",
+      "enabled": true
+    },
+    {
+      "pattern": "quan\\ trọng",
+      "read": "quan trọng",
+      "enabled": true
+    },
+    {
+      "pattern": "slg",
+      "read": "số lượng",
+      "enabled": true
+    },
+    {
+      "pattern": "soluong",
+      "read": "số lượng",
+      "enabled": true
+    },
+    {
+      "pattern": "ttin",
+      "read": "thông tin",
+      "enabled": true
+    },
+    {
+      "pattern": "thongtin",
+      "read": "thông tin",
+      "enabled": true
+    },
+    {
+      "pattern": "đc\\ chỉ",
+      "read": "địa chỉ",
+      "enabled": true
+    },
+    {
+      "pattern": "đchi",
+      "read": "địa chỉ",
+      "enabled": true
+    },
+    {
+      "pattern": "sđt",
+      "read": "số điện thoại",
+      "enabled": true
+    },
+    {
+      "pattern": "tkhoan",
+      "read": "tài khoản",
+      "enabled": true
+    },
+    {
+      "pattern": "t\\.khoan",
+      "read": "tài khoản",
+      "enabled": true
+    },
+    {
+      "pattern": "mkhau",
+      "read": "mật khẩu",
+      "enabled": true
+    },
+    {
+      "pattern": "matkhau",
+      "read": "mật khẩu",
+      "enabled": true
+    },
+    {
+      "pattern": "đn",
+      "read": "đăng nhập",
+      "enabled": true
+    },
+    {
+      "pattern": "dangnhap",
+      "read": "đăng nhập",
+      "enabled": true
+    },
+    {
+      "pattern": "dx",
+      "read": "đăng xuất",
+      "enabled": true
+    },
+    {
+      "pattern": "dangxuat",
+      "read": "đăng xuất",
+      "enabled": true
+    },
+    {
+      "pattern": "bluan",
+      "read": "bình luận",
+      "enabled": true
+    },
+    {
+      "pattern": "binhluan",
+      "read": "bình luận",
+      "enabled": true
+    },
+    {
+      "pattern": "bđăng",
+      "read": "bài đăng",
+      "enabled": true
+    },
+    {
+      "pattern": "ava",
+      "read": "ảnh đại diện",
+      "enabled": true
+    },
+    {
+      "pattern": "avt",
+      "read": "ảnh đại diện",
+      "enabled": true
+    },
+    {
+      "pattern": "tnhan",
+      "read": "tin nhắn",
+      "enabled": true
+    },
+    {
+      "pattern": "tin\\ nh",
+      "read": "tin nhắn",
+      "enabled": true
+    },
+    {
+      "pattern": "ntin",
+      "read": "nhắn tin",
+      "enabled": true
+    },
+    {
+      "pattern": "nhắn\\ tn",
+      "read": "nhắn tin",
+      "enabled": true
+    },
+    {
+      "pattern": "ib\\ riêng",
+      "read": "nhắn tin riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "ib\\ riêng\\ nha",
+      "read": "nhắn tin riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "tl",
+      "read": "trả lời",
+      "enabled": true
+    },
+    {
+      "pattern": "traloi",
+      "read": "trả lời",
+      "enabled": true
+    },
+    {
+      "pattern": "tdoi",
+      "read": "theo dõi",
+      "enabled": true
+    },
+    {
+      "pattern": "theodoi",
+      "read": "theo dõi",
+      "enabled": true
+    },
+    {
+      "pattern": "tym",
+      "read": "lượt thích",
+      "enabled": true
+    },
+    {
+      "pattern": "like",
+      "read": "lượt thích",
+      "enabled": true
+    },
+    {
+      "pattern": "view",
+      "read": "lượt xem",
+      "enabled": true
+    },
+    {
+      "pattern": "afaik",
+      "read": "as far as I know",
+      "enabled": true
+    },
+    {
+      "pattern": "imo",
+      "read": "in my opinion",
+      "enabled": true
+    },
+    {
+      "pattern": "imho",
+      "read": "in my humble opinion",
+      "enabled": true
+    },
+    {
+      "pattern": "fwiw",
+      "read": "for what it is worth",
+      "enabled": true
+    },
+    {
+      "pattern": "cya",
+      "read": "see you later",
+      "enabled": true
+    },
+    {
+      "pattern": "c\\ u\\ soon",
+      "read": "see you soon",
+      "enabled": true
+    },
+    {
+      "pattern": "gl",
+      "read": "good luck",
+      "enabled": true
+    },
+    {
+      "pattern": "gg",
+      "read": "good game",
+      "enabled": true
+    },
+    {
+      "pattern": "wp",
+      "read": "well played",
+      "enabled": true
+    },
+    {
+      "pattern": "hbu",
+      "read": "how about you",
+      "enabled": true
+    },
+    {
+      "pattern": "tldr",
+      "read": "too long; did not read",
+      "enabled": true
+    },
+    {
+      "pattern": "rofl",
+      "read": "rolling on the floor laughing",
+      "enabled": true
+    },
+    {
+      "pattern": "brt",
+      "read": "be right there",
+      "enabled": true
+    },
+    {
+      "pattern": "dw",
+      "read": "do not worry",
+      "enabled": true
+    },
+    {
+      "pattern": "ty",
+      "read": "thank you",
+      "enabled": true
+    },
+    {
+      "pattern": "tysm",
+      "read": "thank you so much",
+      "enabled": true
+    },
+    {
+      "pattern": "yw",
+      "read": "you are welcome",
+      "enabled": true
+    },
+    {
+      "pattern": "ily",
+      "read": "I love you",
+      "enabled": true
+    },
+    {
+      "pattern": "imy",
+      "read": "I miss you",
+      "enabled": true
+    },
+    {
+      "pattern": "gm",
+      "read": "good morning",
+      "enabled": true
+    },
+    {
+      "pattern": "gn",
+      "read": "good night",
+      "enabled": true
+    },
+    {
+      "pattern": "hbd",
+      "read": "happy birthday",
+      "enabled": true
+    },
+    {
+      "pattern": "congrats",
+      "read": "congratulations",
+      "enabled": true
+    },
+    {
+      "pattern": "pls",
+      "read": "please",
+      "enabled": true
+    },
+    {
+      "pattern": "plz",
+      "read": "please",
+      "enabled": true
+    },
+    {
+      "pattern": "bcuz",
+      "read": "because",
+      "enabled": true
+    },
+    {
+      "pattern": "cuz",
+      "read": "because",
+      "enabled": true
+    },
+    {
+      "pattern": "abt",
+      "read": "about",
+      "enabled": true
+    },
+    {
+      "pattern": "ppl",
+      "read": "people",
+      "enabled": true
+    },
+    {
+      "pattern": "msg",
+      "read": "message",
+      "enabled": true
+    },
+    {
+      "pattern": "msgs",
+      "read": "messages",
+      "enabled": true
+    },
+    {
+      "pattern": "dm",
+      "read": "direct message",
+      "enabled": true
+    },
+    {
+      "pattern": "dms",
+      "read": "direct messages",
+      "enabled": true
+    },
+    {
+      "pattern": "faq",
+      "read": "frequently asked questions",
+      "enabled": true
+    },
+    {
+      "pattern": "diy",
+      "read": "do it yourself",
+      "enabled": true
+    },
+    {
+      "pattern": "crm",
+      "read": "customer relationship management",
+      "enabled": true
+    },
+    {
+      "pattern": "seo",
+      "read": "search engine optimization",
+      "enabled": true
+    },
+    {
+      "pattern": "sem",
+      "read": "search engine marketing",
+      "enabled": true
+    },
+    {
+      "pattern": "cta",
+      "read": "call to action",
+      "enabled": true
+    },
+    {
+      "pattern": "roi",
+      "read": "return on investment",
+      "enabled": true
+    },
+    {
+      "pattern": "b2b",
+      "read": "business to business",
+      "enabled": true
+    },
+    {
+      "pattern": "b2c",
+      "read": "business to consumer",
+      "enabled": true
+    },
+    {
+      "pattern": "faqs",
+      "read": "frequently asked questions",
+      "enabled": true
+    },
+    {
+      "pattern": "tnc",
+      "read": "terms and conditions",
+      "enabled": true
+    },
+    {
+      "pattern": "eta",
+      "read": "estimated time of arrival",
+      "enabled": true
+    },
+    {
+      "pattern": "diml",
+      "read": "day in my life",
+      "enabled": true
+    },
+    {
+      "pattern": "dnt",
+      "read": "do not try this at home",
+      "enabled": true
+    },
+    {
+      "pattern": "oc",
+      "read": "original content",
+      "enabled": true
+    },
+    {
+      "pattern": "ui",
+      "read": "user interface",
+      "enabled": true
+    },
+    {
+      "pattern": "ux",
+      "read": "user experience",
+      "enabled": true
+    },
+    {
+      "pattern": "api",
+      "read": "application programming interface",
+      "enabled": true
+    },
+    {
+      "pattern": "faq\\.",
+      "read": "frequently asked question",
+      "enabled": true
+    },
+    {
+      "pattern": "ver",
+      "read": "version",
+      "enabled": true
+    },
+    {
+      "pattern": "vs\\.",
+      "read": "versus",
+      "enabled": true
+    },
+    {
+      "pattern": "approx",
+      "read": "approximately",
+      "enabled": true
+    },
+    {
+      "pattern": "info",
+      "read": "information",
+      "enabled": true
+    },
+    {
+      "pattern": "no\\.",
+      "read": "number",
+      "enabled": true
+    },
+    {
+      "pattern": "dept",
+      "read": "department",
+      "enabled": true
+    },
+    {
+      "pattern": "appt",
+      "read": "appointment",
+      "enabled": true
+    },
+    {
+      "pattern": "ref",
+      "read": "reference",
+      "enabled": true
+    },
+    {
+      "pattern": "doc",
+      "read": "document",
+      "enabled": true
+    },
+    {
+      "pattern": "docs",
+      "read": "documents",
+      "enabled": true
+    },
+    {
+      "pattern": "admin",
+      "read": "administrator",
+      "enabled": true
+    },
+    {
+      "pattern": "mod",
+      "read": "moderator",
+      "enabled": true
+    },
+    {
+      "pattern": "subs",
+      "read": "subscriber",
+      "enabled": true
+    },
+    {
+      "pattern": "notif",
+      "read": "notification",
+      "enabled": true
+    },
+    {
+      "pattern": "notifs",
+      "read": "notifications",
+      "enabled": true
+    },
+    {
+      "pattern": "ss",
+      "read": "screenshot",
+      "enabled": true
+    },
+    {
+      "pattern": "screens",
+      "read": "screenshots",
+      "enabled": true
+    },
+    {
+      "pattern": "dm\\ me",
+      "read": "directly",
+      "enabled": true
+    },
+    {
+      "pattern": "msg\\ me",
+      "read": "message me",
+      "enabled": true
+    },
+    {
+      "pattern": "fbk",
+      "read": "follow back",
+      "enabled": true
+    },
+    {
+      "pattern": "fff",
+      "read": "follow for follow",
+      "enabled": true
+    },
+    {
+      "pattern": "lfl",
+      "read": "like for like",
+      "enabled": true
+    },
+    {
+      "pattern": "sfs",
+      "read": "share for share",
+      "enabled": true
+    },
+    {
+      "pattern": "nsfw",
+      "read": "not safe for work",
+      "enabled": true
+    },
+    {
+      "pattern": "sfw",
+      "read": "safe for work",
+      "enabled": true
+    },
+    {
+      "pattern": "dnd",
+      "read": "do not disturb",
+      "enabled": true
+    },
+    {
+      "pattern": "tbc",
+      "read": "to be continued",
+      "enabled": true
+    },
+    {
+      "pattern": "poc",
+      "read": "proof of concept",
+      "enabled": true
+    },
+    {
+      "pattern": "fu",
+      "read": "frequently used",
+      "enabled": true
+    },
+    {
+      "pattern": "hu",
+      "read": "heads up",
+      "enabled": true
+    },
+    {
+      "pattern": "kit",
+      "read": "keep in touch",
+      "enabled": true
+    },
+    {
+      "pattern": "ltns",
+      "read": "long time no see",
+      "enabled": true
+    },
+    {
+      "pattern": "afa",
+      "read": "as far as",
+      "enabled": true
+    },
+    {
+      "pattern": "bty",
+      "read": "by the way",
+      "enabled": true
+    },
+    {
+      "pattern": "tg",
+      "read": "thank goodness",
+      "enabled": true
+    },
+    {
+      "pattern": "flexing",
+      "read": "khoe khoang",
+      "enabled": true
+    },
+    {
+      "pattern": "viral",
+      "read": "được chú ý bất ngờ",
+      "enabled": true
+    },
+    {
+      "pattern": "internet\\ famous",
+      "read": "nổi tiếng trên mạng",
+      "enabled": true
+    },
+    {
+      "pattern": "trend",
+      "read": "xu hướng",
+      "enabled": true
+    },
+    {
+      "pattern": "trending",
+      "read": "theo xu hướng",
+      "enabled": true
+    },
+    {
+      "pattern": "đu\\ trend",
+      "read": "bắt xu hướng",
+      "enabled": true
+    },
+    {
+      "pattern": "viral\\ content",
+      "read": "nội dung lan truyền",
+      "enabled": true
+    },
+    {
+      "pattern": "hot\\ trend",
+      "read": "chủ đề đang thịnh hành",
+      "enabled": true
+    },
+    {
+      "pattern": "content\\ creator",
+      "read": "người sáng tạo nội dung",
+      "enabled": true
+    },
+    {
+      "pattern": "creator",
+      "read": "nhà sáng tạo",
+      "enabled": true
+    },
+    {
+      "pattern": "influencer",
+      "read": "người có sức ảnh hưởng",
+      "enabled": true
+    },
+    {
+      "pattern": "viewer",
+      "read": "người xem",
+      "enabled": true
+    },
+    {
+      "pattern": "follower",
+      "read": "người theo dõi",
+      "enabled": true
+    },
+    {
+      "pattern": "subscriber",
+      "read": "người đăng ký",
+      "enabled": true
+    },
+    {
+      "pattern": "engagement",
+      "read": "tương tác",
+      "enabled": true
+    },
+    {
+      "pattern": "reach",
+      "read": "lượt tiếp cận",
+      "enabled": true
+    },
+    {
+      "pattern": "impression",
+      "read": "lượt hiển thị",
+      "enabled": true
+    },
+    {
+      "pattern": "ctr",
+      "read": "tỷ lệ nhấp",
+      "enabled": true
+    },
+    {
+      "pattern": "conversion\\ rate",
+      "read": "tỷ lệ chuyển đổi",
+      "enabled": true
+    },
+    {
+      "pattern": "landing\\ page",
+      "read": "trang đích",
+      "enabled": true
+    },
+    {
+      "pattern": "user\\ generated\\ content",
+      "read": "nội dung do người dùng tạo",
+      "enabled": true
+    },
+    {
+      "pattern": "branded\\ content",
+      "read": "nội dung do thương hiệu tạo",
+      "enabled": true
+    },
+    {
+      "pattern": "ad\\ content",
+      "read": "nội dung quảng cáo",
+      "enabled": true
+    },
+    {
+      "pattern": "paid\\ ads",
+      "read": "quảng cáo trả phí",
+      "enabled": true
+    },
+    {
+      "pattern": "organic\\ ads",
+      "read": "quảng cáo tự nhiên",
+      "enabled": true
+    },
+    {
+      "pattern": "target\\ audience",
+      "read": "đối tượng mục tiêu",
+      "enabled": true
+    },
+    {
+      "pattern": "lead",
+      "read": "khách hàng tiềm năng",
+      "enabled": true
+    },
+    {
+      "pattern": "call\\ to\\ action",
+      "read": "lời kêu gọi hành động",
+      "enabled": true
+    },
+    {
+      "pattern": "search\\ engine\\ optimization",
+      "read": "tối ưu công cụ tìm kiếm",
+      "enabled": true
+    },
+    {
+      "pattern": "optimize",
+      "read": "tối ưu hóa",
+      "enabled": true
+    },
+    {
+      "pattern": "analytics",
+      "read": "phân tích dữ liệu",
+      "enabled": true
+    },
+    {
+      "pattern": "preview",
+      "read": "bản xem trước",
+      "enabled": true
+    },
+    {
+      "pattern": "draft",
+      "read": "bản nháp",
+      "enabled": true
+    },
+    {
+      "pattern": "repost",
+      "read": "đăng lại",
+      "enabled": true
+    },
+    {
+      "pattern": "reshare",
+      "read": "chia sẻ lại",
+      "enabled": true
+    },
+    {
+      "pattern": "pinned\\ comment",
+      "read": "bình luận ghim",
+      "enabled": true
+    },
+    {
+      "pattern": "top\\ comment",
+      "read": "bình luận nổi bật",
+      "enabled": true
+    },
+    {
+      "pattern": "user\\ post",
+      "read": "nội dung do người dùng đăng",
+      "enabled": true
+    },
+    {
+      "pattern": "original\\ post",
+      "read": "nội dung gốc",
+      "enabled": true
+    },
+    {
+      "pattern": "comment",
+      "read": "bình luận",
+      "enabled": true
+    },
+    {
+      "pattern": "reply",
+      "read": "trả lời",
+      "enabled": true
+    },
+    {
+      "pattern": "direct\\ message",
+      "read": "tin nhắn riêng",
+      "enabled": true
+    },
+    {
+      "pattern": "profile\\ picture",
+      "read": "ảnh đại diện",
+      "enabled": true
+    },
+    {
+      "pattern": "bio",
+      "read": "tiểu sử",
+      "enabled": true
+    },
+    {
+      "pattern": "link\\ in\\ bio",
+      "read": "liên kết trong tiểu sử",
+      "enabled": true
+    },
+    {
+      "pattern": "for\\ you\\ page",
+      "read": "trang dành cho bạn",
+      "enabled": true
+    },
+    {
+      "pattern": "trending\\ sound",
+      "read": "xu hướng âm thanh",
+      "enabled": true
+    },
+    {
+      "pattern": "original\\ sound",
+      "read": "âm thanh gốc",
+      "enabled": true
+    },
+    {
+      "pattern": "short\\ video",
+      "read": "video ngắn",
+      "enabled": true
+    },
+    {
+      "pattern": "short\\ form\\ content",
+      "read": "nội dung dạng ngắn",
+      "enabled": true
+    },
+    {
+      "pattern": "long\\ form\\ content",
+      "read": "nội dung dạng dài",
+      "enabled": true
+    },
+    {
+      "pattern": "behind\\ the\\ scenes",
+      "read": "video hậu trường",
+      "enabled": true
+    },
+    {
+      "pattern": "behind\\ scenes",
+      "read": "hậu trường",
+      "enabled": true
+    },
+    {
+      "pattern": "day\\ in\\ the\\ life",
+      "read": "một ngày trong cuộc sống",
+      "enabled": true
+    },
+    {
+      "pattern": "challenge",
+      "read": "thử thách",
+      "enabled": true
+    },
+    {
+      "pattern": "meme",
+      "read": "trò đùa trên mạng",
+      "enabled": true
+    },
+    {
+      "pattern": "memes",
+      "read": "ảnh chế",
+      "enabled": true
+    },
+    {
+      "pattern": "meme\\ template",
+      "read": "mẫu meme",
+      "enabled": true
+    },
+    {
+      "pattern": "viral\\ quote",
+      "read": "câu nói viral",
+      "enabled": true
+    },
+    {
+      "pattern": "duet",
+      "read": "bắt chước",
+      "enabled": true
+    },
+    {
+      "pattern": "stitch",
+      "read": "ghép video",
+      "enabled": true
+    },
+    {
+      "pattern": "livestream",
+      "read": "phát trực tiếp",
+      "enabled": true
+    },
+    {
+      "pattern": "live\\ stream",
+      "read": "buổi phát trực tiếp",
+      "enabled": true
+    },
+    {
+      "pattern": "live\\ viewers",
+      "read": "người xem trực tiếp",
+      "enabled": true
+    },
+    {
+      "pattern": "live\\ gifts",
+      "read": "quà tặng trực tiếp",
+      "enabled": true
+    },
+    {
+      "pattern": "chat\\ room",
+      "read": "phòng trò chuyện",
+      "enabled": true
+    },
+    {
+      "pattern": "live\\ room",
+      "read": "phòng phát trực tiếp",
+      "enabled": true
+    },
+    {
+      "pattern": "moderator",
+      "read": "người điều hành",
+      "enabled": true
+    },
+    {
+      "pattern": "administrator",
+      "read": "quản trị viên",
+      "enabled": true
+    },
+    {
+      "pattern": "alt\\ account",
+      "read": "tài khoản phụ",
+      "enabled": true
+    },
+    {
+      "pattern": "main\\ account",
+      "read": "tài khoản chính",
+      "enabled": true
+    },
+    {
+      "pattern": "fake\\ account",
+      "read": "tài khoản giả",
+      "enabled": true
+    },
+    {
+      "pattern": "bot\\ account",
+      "read": "tài khoản ảo",
+      "enabled": true
+    },
+    {
+      "pattern": "locked\\ account",
+      "read": "tài khoản bị khóa",
+      "enabled": true
+    },
+    {
+      "pattern": "verified",
+      "read": "xác minh",
+      "enabled": true
+    },
+    {
+      "pattern": "verification\\ badge",
+      "read": "dấu xác minh",
+      "enabled": true
+    },
+    {
+      "pattern": "badge",
+      "read": "huy hiệu",
+      "enabled": true
+    },
+    {
+      "pattern": "fake\\ news",
+      "read": "tin giả",
+      "enabled": true
+    },
+    {
+      "pattern": "misinformation",
+      "read": "thông tin sai lệch",
+      "enabled": true
+    },
+    {
+      "pattern": "controversial\\ content",
+      "read": "nội dung gây tranh cãi",
+      "enabled": true
+    },
+    {
+      "pattern": "drama",
+      "read": "tranh cãi trên mạng",
+      "enabled": true
+    },
+    {
+      "pattern": "expose",
+      "read": "bóc phốt",
+      "enabled": true
+    },
+    {
+      "pattern": "feedback",
+      "read": "phản hồi",
+      "enabled": true
+    },
+    {
+      "pattern": "review",
+      "read": "đánh giá",
+      "enabled": true
+    },
+    {
+      "pattern": "positive\\ review",
+      "read": "đánh giá tích cực",
+      "enabled": true
+    },
+    {
+      "pattern": "negative\\ review",
+      "read": "đánh giá tiêu cực",
+      "enabled": true
+    },
+    {
+      "pattern": "customer\\ feedback",
+      "read": "phản hồi của khách hàng",
+      "enabled": true
+    },
+    {
+      "pattern": "gen\\ ai",
+      "read": "trí tuệ nhân tạo tạo sinh",
+      "enabled": true
+    },
+    {
+      "pattern": "llm",
+      "read": "mô hình ngôn ngữ lớn",
+      "enabled": true
+    },
+    {
+      "pattern": "nlp",
+      "read": "xử lý ngôn ngữ tự nhiên",
+      "enabled": true
+    },
+    {
+      "pattern": "tts",
+      "read": "chuyển văn bản thành giọng nói",
+      "enabled": true
+    },
+    {
+      "pattern": "asr",
+      "read": "nhận dạng giọng nói",
+      "enabled": true
+    },
+    {
+      "pattern": "ocr",
+      "read": "nhận dạng ký tự quang học",
+      "enabled": true
+    },
+    {
+      "pattern": "generator",
+      "read": "trình tạo",
+      "enabled": true
+    },
+    {
+      "pattern": "model",
+      "read": "mô hình",
+      "enabled": true
+    },
+    {
+      "pattern": "data",
+      "read": "dữ liệu",
+      "enabled": true
+    },
+    {
+      "pattern": "dataset",
+      "read": "tập dữ liệu",
+      "enabled": true
+    },
+    {
+      "pattern": "machine\\ learning",
+      "read": "học máy",
+      "enabled": true
+    },
+    {
+      "pattern": "deep\\ learning",
+      "read": "học sâu",
+      "enabled": true
+    },
+    {
+      "pattern": "neural\\ network",
+      "read": "mạng nơ ron",
+      "enabled": true
+    },
+    {
+      "pattern": "voiceover",
+      "read": "giọng đọc",
+      "enabled": true
+    },
+    {
+      "pattern": "narration",
+      "read": "thuyết minh",
+      "enabled": true
+    },
+    {
+      "pattern": "dubbing",
+      "read": "lồng tiếng",
+      "enabled": true
+    },
+    {
+      "pattern": "lip\\ sync",
+      "read": "đồng bộ khẩu hình",
+      "enabled": true
+    },
+    {
+      "pattern": "sync",
+      "read": "đồng bộ",
+      "enabled": true
+    },
+    {
+      "pattern": "fps",
+      "read": "tốc độ khung hình",
+      "enabled": true
+    },
+    {
+      "pattern": "frame",
+      "read": "khung hình",
+      "enabled": true
+    },
+    {
+      "pattern": "resolution",
+      "read": "độ phân giải",
+      "enabled": true
+    },
+    {
+      "pattern": "aspect\\ ratio",
+      "read": "tỷ lệ khung hình",
+      "enabled": true
+    },
+    {
+      "pattern": "vertical\\ video",
+      "read": "màn hình dọc",
+      "enabled": true
+    },
+    {
+      "pattern": "horizontal\\ video",
+      "read": "màn hình ngang",
+      "enabled": true
+    },
+    {
+      "pattern": "format",
+      "read": "định dạng",
+      "enabled": true
+    },
+    {
+      "pattern": "encoding",
+      "read": "mã hóa",
+      "enabled": true
+    },
+    {
+      "pattern": "decoding",
+      "read": "giải mã",
+      "enabled": true
+    },
+    {
+      "pattern": "encoder",
+      "read": "bộ mã hóa",
+      "enabled": true
+    },
+    {
+      "pattern": "decoder",
+      "read": "bộ giải mã",
+      "enabled": true
+    },
+    {
+      "pattern": "audio",
+      "read": "âm thanh",
+      "enabled": true
+    },
+    {
+      "pattern": "image",
+      "read": "hình ảnh",
+      "enabled": true
+    },
+    {
+      "pattern": "vid",
+      "read": "video",
+      "enabled": true
+    },
+    {
+      "pattern": "mp4",
+      "read": "định dạng mp4",
+      "enabled": true
+    },
+    {
+      "pattern": "mp3",
+      "read": "định dạng mp3",
+      "enabled": true
+    },
+    {
+      "pattern": "wav",
+      "read": "định dạng wav",
+      "enabled": true
+    },
+    {
+      "pattern": "webm",
+      "read": "định dạng webm",
+      "enabled": true
+    },
+    {
+      "pattern": "mov",
+      "read": "định dạng mov",
+      "enabled": true
+    },
+    {
+      "pattern": "mkv",
+      "read": "định dạng mkv",
+      "enabled": true
+    },
+    {
+      "pattern": "h\\.264",
+      "read": "h264",
+      "enabled": true
+    },
+    {
+      "pattern": "h\\.265",
+      "read": "h265",
+      "enabled": true
+    },
+    {
+      "pattern": "aac",
+      "read": "a a c",
+      "enabled": true
+    },
+    {
+      "pattern": "bps",
+      "read": "bit trên giây",
+      "enabled": true
+    },
+    {
+      "pattern": "bitrate",
+      "read": "tốc độ bit",
+      "enabled": true
+    },
+    {
+      "pattern": "sample\\ rate",
+      "read": "tần số lấy mẫu",
+      "enabled": true
+    },
+    {
+      "pattern": "volume",
+      "read": "âm lượng",
+      "enabled": true
+    },
+    {
+      "pattern": "denoise",
+      "read": "giảm nhiễu",
+      "enabled": true
+    },
+    {
+      "pattern": "noise\\ reduction",
+      "read": "khử tiếng ồn",
+      "enabled": true
+    },
+    {
+      "pattern": "audio\\ normalization",
+      "read": "cân bằng âm thanh",
+      "enabled": true
+    },
+    {
+      "pattern": "loudness\\ normalization",
+      "read": "chuẩn hóa âm lượng",
+      "enabled": true
+    },
+    {
+      "pattern": "peak",
+      "read": "đỉnh âm thanh",
+      "enabled": true
+    },
+    {
+      "pattern": "lufs",
+      "read": "mức âm thanh trung bình",
+      "enabled": true
+    },
+    {
+      "pattern": "reference\\ audio",
+      "read": "bản tham chiếu",
+      "enabled": true
+    },
+    {
+      "pattern": "reference\\ voice",
+      "read": "giọng tham chiếu",
+      "enabled": true
+    },
+    {
+      "pattern": "voice\\ cloning",
+      "read": "nhân bản giọng nói",
+      "enabled": true
+    },
+    {
+      "pattern": "voice\\ synthesis",
+      "read": "tạo giọng nói",
+      "enabled": true
+    },
+    {
+      "pattern": "synthetic\\ voice",
+      "read": "giọng nói tổng hợp",
+      "enabled": true
+    },
+    {
+      "pattern": "voice\\ sample",
+      "read": "mẫu giọng",
+      "enabled": true
+    },
+    {
+      "pattern": "speaking\\ rate",
+      "read": "tốc độ đọc",
+      "enabled": true
+    },
+    {
+      "pattern": "pitch",
+      "read": "cao độ",
+      "enabled": true
+    },
+    {
+      "pattern": "intonation",
+      "read": "ngữ điệu",
+      "enabled": true
+    },
+    {
+      "pattern": "pause",
+      "read": "ngắt nghỉ",
+      "enabled": true
+    },
+    {
+      "pattern": "timestamp",
+      "read": "dấu thời gian",
+      "enabled": true
+    },
+    {
+      "pattern": "subtitle",
+      "read": "phụ đề",
+      "enabled": true
+    },
+    {
+      "pattern": "closed\\ captions",
+      "read": "phụ đề đồng bộ",
+      "enabled": true
+    },
+    {
+      "pattern": "transcript",
+      "read": "bản chép lời",
+      "enabled": true
+    },
+    {
+      "pattern": "speech\\ to\\ text",
+      "read": "chuyển lời nói thành văn bản",
+      "enabled": true
+    },
+    {
+      "pattern": "text\\ to\\ speech",
+      "read": "chuyển văn bản thành giọng nói",
+      "enabled": true
+    },
+    {
+      "pattern": "render",
+      "read": "bản dựng",
+      "enabled": true
+    },
+    {
+      "pattern": "rendering",
+      "read": "kết xuất",
+      "enabled": true
+    },
+    {
+      "pattern": "video\\ editing",
+      "read": "dựng video",
+      "enabled": true
+    },
+    {
+      "pattern": "video\\ editor",
+      "read": "biên tập video",
+      "enabled": true
+    },
+    {
+      "pattern": "card\\ rendering",
+      "read": "dựng thẻ",
+      "enabled": true
+    },
+    {
+      "pattern": "transition",
+      "read": "hiệu ứng chuyển cảnh",
+      "enabled": true
+    },
+    {
+      "pattern": "overlay",
+      "read": "lớp phủ",
+      "enabled": true
+    },
+    {
+      "pattern": "layer",
+      "read": "lớp",
+      "enabled": true
+    },
+    {
+      "pattern": "font",
+      "read": "phông chữ",
+      "enabled": true
+    },
+    {
+      "pattern": "template",
+      "read": "mẫu thiết kế",
+      "enabled": true
+    },
+    {
+      "pattern": "thumbnail",
+      "read": "ảnh thu nhỏ",
+      "enabled": true
+    },
+    {
+      "pattern": "background",
+      "read": "hình nền",
+      "enabled": true
+    },
+    {
+      "pattern": "foreground",
+      "read": "tiền cảnh",
+      "enabled": true
+    },
+    {
+      "pattern": "export",
+      "read": "xuất tệp",
+      "enabled": true
+    },
+    {
+      "pattern": "import",
+      "read": "nhập tệp",
+      "enabled": true
+    },
+    {
+      "pattern": "download",
+      "read": "tải xuống",
+      "enabled": true
+    },
+    {
+      "pattern": "upload",
+      "read": "tải lên",
+      "enabled": true
+    },
+    {
+      "pattern": "cache",
+      "read": "bộ nhớ đệm",
+      "enabled": true
+    },
+    {
+      "pattern": "hardware\\ acceleration",
+      "read": "tăng tốc phần cứng",
+      "enabled": true
+    },
+    {
+      "pattern": "gpu",
+      "read": "bộ xử lý đồ họa",
+      "enabled": true
+    },
+    {
+      "pattern": "cpu",
+      "read": "bộ xử lý trung tâm",
+      "enabled": true
+    },
+    {
+      "pattern": "ram",
+      "read": "bộ nhớ truy cập ngẫu nhiên",
+      "enabled": true
+    },
+    {
+      "pattern": "ssd",
+      "read": "ổ đĩa thể rắn",
+      "enabled": true
+    },
+    {
+      "pattern": "os",
+      "read": "hệ điều hành",
+      "enabled": true
+    },
+    {
+      "pattern": "user\\ interface",
+      "read": "giao diện người dùng",
+      "enabled": true
+    },
+    {
+      "pattern": "user\\ experience",
+      "read": "trải nghiệm người dùng",
+      "enabled": true
+    },
+    {
+      "pattern": "web\\ app",
+      "read": "ứng dụng web",
+      "enabled": true
+    },
+    {
+      "pattern": "application\\ programming\\ interface",
+      "read": "giao diện lập trình ứng dụng",
+      "enabled": true
+    },
+    {
+      "pattern": "source\\ code",
+      "read": "mã nguồn",
+      "enabled": true
+    },
+    {
+      "pattern": "bug",
+      "read": "lỗi chương trình",
+      "enabled": true
+    },
+    {
+      "pattern": "debug",
+      "read": "sửa lỗi",
+      "enabled": true
+    },
+    {
+      "pattern": "update",
+      "read": "bản cập nhật",
+      "enabled": true
+    },
+    {
+      "pattern": "version",
+      "read": "phiên bản",
+      "enabled": true
+    },
+    {
+      "pattern": "settings",
+      "read": "cài đặt",
+      "enabled": true
+    },
+    {
+      "pattern": "config",
+      "read": "cấu hình",
+      "enabled": true
+    },
+    {
+      "pattern": "option",
+      "read": "tùy chọn",
+      "enabled": true
+    },
+    {
+      "pattern": "workflow",
+      "read": "quy trình",
+      "enabled": true
+    },
+    {
+      "pattern": "automation",
+      "read": "tự động hóa",
+      "enabled": true
+    },
+    {
+      "pattern": "progress",
+      "read": "tiến độ",
+      "enabled": true
+    },
+    {
+      "pattern": "completed",
+      "read": "hoàn thành",
+      "enabled": true
+    },
+    {
+      "pattern": "processing",
+      "read": "đang xử lý",
+      "enabled": true
+    },
+    {
+      "pattern": "failed",
+      "read": "thất bại",
+      "enabled": true
+    },
+    {
+      "pattern": "ig",
+      "read": "Instagram",
+      "enabled": true
+    },
+    {
+      "pattern": "ins",
+      "read": "Instagram",
+      "enabled": true
+    },
+    {
+      "pattern": "tiktok",
+      "read": "TikTok",
+      "enabled": true
+    },
+    {
+      "pattern": "tik\\ tok",
+      "read": "TikTok",
+      "enabled": true
+    },
+    {
+      "pattern": "threads",
+      "read": "Threads",
+      "enabled": true
+    },
+    {
+      "pattern": "youtube",
+      "read": "YouTube",
+      "enabled": true
+    },
+    {
+      "pattern": "twitter\\ x",
+      "read": "X",
+      "enabled": true
+    },
+    {
+      "pattern": "zalo",
+      "read": "Zalo",
+      "enabled": true
+    },
+    {
+      "pattern": "tele",
+      "read": "Telegram",
+      "enabled": true
+    },
+    {
+      "pattern": "disc",
+      "read": "Discord",
+      "enabled": true
+    },
+    {
+      "pattern": "mess",
+      "read": "Messenger",
+      "enabled": true
+    },
+    {
+      "pattern": "wa\\ app",
+      "read": "WhatsApp",
+      "enabled": true
+    },
+    {
+      "pattern": "reddit",
+      "read": "Reddit",
+      "enabled": true
+    },
+    {
+      "pattern": "pin",
+      "read": "Pinterest",
+      "enabled": true
+    },
+    {
+      "pattern": "linkedin",
+      "read": "LinkedIn",
+      "enabled": true
+    },
+    {
+      "pattern": "capcut",
+      "read": "CapCut",
+      "enabled": true
+    },
+    {
+      "pattern": "canva",
+      "read": "Canva",
+      "enabled": true
+    },
+    {
+      "pattern": "ggl",
+      "read": "Google",
+      "enabled": true
+    },
+    {
+      "pattern": "chrome",
+      "read": "Chrome",
+      "enabled": true
+    },
+    {
+      "pattern": "win",
+      "read": "Windows",
+      "enabled": true
+    },
+    {
+      "pattern": "and",
+      "read": "Android",
+      "enabled": true
+    },
+    {
+      "pattern": "ip",
+      "read": "iPhone",
+      "enabled": true
+    },
+    {
+      "pattern": "open\\ ai",
+      "read": "OpenAI",
+      "enabled": true
+    },
+    {
+      "pattern": "chat\\ gpt",
+      "read": "ChatGPT",
+      "enabled": true
+    },
+    {
+      "pattern": "vie\\ neu",
+      "read": "VieNeu",
+      "enabled": true
+    },
+    {
+      "pattern": "nma",
+      "read": "nhưng mà",
+      "enabled": true
+    },
+    {
+      "pattern": "bome",
+      "read": "bỏ mẹ",
+      "enabled": true
+    },
+    {
+      "pattern": "dhs",
+      "read": "đéo hiểu sao",
+      "enabled": true
+    },
+    {
+      "pattern": "đhs",
+      "read": "đéo hiểu sao",
+      "enabled": true
+    },
+    {
+      "pattern": "đ",
+      "read": "đéo",
+      "enabled": true
+    },
+    {
+      "pattern": "ng",
+      "read": "người",
+      "enabled": true
+    },
+    {
+      "pattern": "b",
+      "read": "bạn",
+      "enabled": true
+    },
+    {
+      "pattern": "e",
+      "read": "em",
+      "enabled": true
+    },
+    {
+      "pattern": "E",
+      "read": "em",
+      "enabled": true
+    },
+    {
+      "pattern": "A",
+      "read": "ANH",
+      "enabled": true
+    },
+    {
+      "pattern": "a",
+      "read": "anh",
+      "enabled": true
+    }
+  ]
+}
